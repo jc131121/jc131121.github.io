@@ -1,0 +1,16 @@
+/* v36 shared illustration system: real vector scenes, not emoji or stock photos */
+.iro-page-art{width:min(100%,320px);height:auto;aspect-ratio:440/290;object-fit:contain;display:block;flex:none;border-radius:24px;box-shadow:0 12px 34px rgba(65,73,58,.07)}
+.page-intro.iro-art-intro{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(190px,300px);align-items:center;column-gap:32px;row-gap:10px}
+.page-intro.iro-art-intro > :not(.iro-page-art){grid-column:1}
+.page-intro.iro-art-intro > .iro-page-art{grid-column:2;grid-row:1/span 5;justify-self:end}
+.hero .container.iro-hero-art{position:relative;padding-right:min(34%,350px)}
+.iro-hero-art > .iro-page-art{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(32%,330px)}
+.flat-product-card .flat-illustration{width:100%!important;max-width:280px!important;height:auto!important;aspect-ratio:440/290;object-fit:contain;border-radius:18px}
+.flat-tab-icon{width:60px!important;height:43px!important;object-fit:contain!important;border-radius:8px}
+@media(max-width:760px){.page-intro.iro-art-intro{grid-template-columns:minmax(0,1fr) 115px;gap:8px}.page-intro.iro-art-intro>.iro-page-art{width:115px;box-shadow:none}.hero .container.iro-hero-art{padding-right:0}.iro-hero-art>.iro-page-art{position:static;transform:none;width:210px;max-width:70%;margin:16px auto 0}.flat-tab-icon{width:45px!important;height:35px!important}}
+@media(max-width:400px){.page-intro.iro-art-intro{grid-template-columns:1fr}.page-intro.iro-art-intro>.iro-page-art{grid-column:1;grid-row:auto;justify-self:center;width:190px}}
+
+.iro-calc-art-banner{display:flex;justify-content:flex-end;padding-top:12px}.iro-calc-art-banner .iro-page-art{max-width:210px}@media(max-width:760px){.iro-calc-art-banner{justify-content:center}}
+@media(max-width:760px) {
+  .page-intro.iro-art-intro > :not(.iro-page-art) { min-width:0; overflow-wrap:anywhere; }
+}

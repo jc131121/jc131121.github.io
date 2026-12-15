@@ -1,0 +1,17 @@
+/* Scoped product details: restrained icons and readable mobile rows. */
+#package-details .package-price-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.65}
+#package-details th,#package-details td{padding:14px 10px;border-bottom:1px solid #e8e5df;text-align:left;overflow-wrap:anywhere}
+#package-details th{background:#f6f5f1;font-weight:600}
+#package-details th:first-child{width:29%}#package-details th:last-child{width:25%}
+#package-details td:last-child,#package-details th:last-child{text-align:right;white-space:nowrap}
+#package-details .package-item-icon{display:inline-block;width:1.65em;margin-right:5px;text-align:center;font-size:18px;vertical-align:baseline}
+#package-details .package-summary{font-weight:600}#package-details .package-total{background:#f6f5f1;font-weight:700}
+#package-details .package-free-list{list-style:none;padding:0}#package-details .package-free-list li{padding:9px 0}
+#package-details h2:not(:first-child){margin-top:32px}
+@media(max-width:600px){#package-details .package-price-table,#package-details tbody{display:block}#package-details thead{display:none}#package-details tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;padding:16px 0;border-bottom:1px solid #e8e5df}#package-details td{border:0;padding:0}#package-details td:first-child{font-weight:600}#package-details tr:not(.package-summary):not(.package-total) td:nth-child(2){grid-column:1;grid-row:2;color:#666;font-size:14px;padding-left:35px}#package-details td:last-child{grid-column:2;grid-row:1;align-self:start}#package-details .package-summary,#package-details .package-total{padding:14px 10px}}
+
+#package-details img.package-item-icon{width:32px;height:26px;object-fit:contain;vertical-align:middle;margin-right:6px;background:#fff}
+/* Older global table rules reserve desktop width even in the stacked layout. */
+@media (max-width:600px) {
+  #package-details table.package-price-table { min-width:0; max-width:100%; }
+}

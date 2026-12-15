@@ -1,0 +1,10 @@
+(()=>{'use strict';const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 8: actual particle cluster around logo; no image asset fabricated
+if(!reduced)document.querySelectorAll('.logo').forEach(el=>{el.style.position='relative';for(let i=0;i<12;i++){const p=document.createElement('span');p.className='iro-motion-particle';p.textContent=i%3===0?'✦':'•';p.style.setProperty('--x',Math.round(Math.cos(i*Math.PI/6)*75)+'px');p.style.setProperty('--y',Math.round(Math.sin(i*Math.PI/6)*34)+'px');p.style.left='45%';p.style.top='45%';p.style.animationDelay=i*70+'ms';el.append(p)}});
+// 7: animated path near procedure information, when present
+for(const el of document.querySelectorAll('.iro-flow-path')){el.classList.add('iro-flow-progress')}
+// 2: search filtering with reveal and exact count
+const search=document.getElementById('hall-search');if(search){const rows=[...document.querySelectorAll('.search-results [data-hall]')];function filter(){let q=search.value.replace(/\s/g,'').toLowerCase(),count=0;for(const row of rows){const hit=row.textContent.replace(/\s/g,'').toLowerCase().includes(q);row.hidden=!hit;if(hit){count++;if(!reduced)row.animate([{opacity:.3,transform:'translateY(7px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,fill:'both'})}}document.getElementById('hall-count').textContent=count+'개 결과'}search.addEventListener('input',filter);filter()}
+// 3: tabs via existing selection controls; 6: focus on changed costs; 4: graph bars use same calculation event
+const calc=document.getElementById('iro-calculator');if(calc){calc.addEventListener('seoro:cost-updated',(ev)=>{const d=ev.detail;const vals=[d.package,d.facility||0,d.food||0,(d.flower||0)+(d.extra||0)+(d.burial||0)];const sum=vals.reduce((a,b)=>a+b,0)||1;calc.querySelectorAll('.iro-mobile-mini span').forEach((el,i)=>el.style.width=(vals[i]/sum*100)+'%');const c=calc.querySelector('.iro-chart');if(c&&!reduced)c.animate([{boxShadow:'0 0 0 3px #ffe36a55'},{boxShadow:'0 0 0 0 transparent'}],{duration:450})});}
+})();

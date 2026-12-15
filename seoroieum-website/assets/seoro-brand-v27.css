@@ -1,0 +1,5 @@
+/* v27: clear main consultation action and consistent fixed navigation */
+.hero-consult-cta{box-shadow:0 9px 22px rgba(132,103,15,.15);font-size:17px}
+.v22-action-dock{z-index:45}
+body:has(.v22-action-dock) .consult-float,body:has(.v22-action-dock) .mobile-actions{display:none!important}
+@media(max-width:800px){.hero .buttons .hero-consult-cta{width:100%;min-height:58px;font-size:17px}.hero .buttons{gap:10px}.v22-action-dock{bottom:0}}

@@ -1,0 +1,40 @@
+/* v11: 계산과 동시에 보이는 실제 비용 그래프 */
+.iro-calc .iro-container{width:min(1240px,calc(100% - 32px))}
+.iro-shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);align-items:start;overflow:visible;background:transparent;box-shadow:none;border:0;gap:22px}
+.iro-input-column,.iro-result{background:#fff;border:1px solid #eae4d5;border-radius:22px;box-shadow:0 12px 40px #3e371309;min-width:0;overflow:hidden}
+.iro-result{position:sticky;top:22px;padding:27px 25px;max-height:calc(100vh - 44px);overflow-y:auto;scrollbar-width:thin}
+.iro-step{padding:27px 24px}.iro-step:last-child{border-bottom:0}
+.iro-chart{display:flex;flex-direction:column;gap:13px;background:#fff;border:1px solid #eee7d7;border-radius:16px;padding:19px 16px;margin:18px 0 10px}
+.iro-chart-header{font-size:16px;font-weight:850;margin-bottom:4px}
+.iro-bar-row{min-width:0}.iro-bar-row[hidden]{display:none}.iro-bar-meta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;font-weight:650;margin-bottom:6px}.iro-bar-meta strong{font-size:15px;white-space:nowrap}
+.iro-bar-track{height:12px;border-radius:20px;background:#f2eee4;overflow:hidden}.iro-bar-fill{height:100%;width:0;border-radius:20px;background:#e5b830;transform-origin:left center;transition:width .65s cubic-bezier(.22,1,.36,1)}
+.iro-bar-row[data-cost=package] .iro-bar-fill{background:#e7b92c}.iro-bar-row[data-cost=facility] .iro-bar-fill{background:#6e9c96}.iro-bar-row[data-cost=food] .iro-bar-fill{background:#db996e}.iro-bar-row[data-cost=flower] .iro-bar-fill{background:#b7a2d6}.iro-bar-row[data-cost=extra] .iro-bar-fill{background:#a7a29a}.iro-bar-row[data-cost=burial] .iro-bar-fill{background:#708ab8}
+.iro-chart-note{font-size:12px;line-height:1.5;color:#777167;margin:3px 0 0}.iro-mobile-live{display:none}
+
+
+@media(max-width:880px){.iro-shell{grid-template-columns:1fr;gap:16px}.iro-result{position:static;max-height:none;overflow:visible}.iro-mobile-live{display:flex;position:sticky;top:0;z-index:4;justify-content:space-between;align-items:center;gap:12px;background:#ffe36a;padding:12px 20px;font-size:14px;font-weight:800;border-bottom:1px solid #d7bb4b}.iro-mobile-live strong{font-size:22px;letter-spacing:-.04em}.iro-input-column{overflow:visible}.iro-step{padding:24px 20px}}
+@media(max-width:450px){.iro-chart{padding:15px 12px}.iro-bar-meta{font-size:13px}.iro-bar-meta strong{font-size:14px}.iro-result{padding:23px 18px}}
+@media(prefers-reduced-motion:reduce){.iro-bar-fill{transition:none!important}}
+
+.iro-review-stage{border-radius:24px;padding:clamp(22px,4vw,48px);background:#fffbf1;border:1px solid #eae4d5;margin:0 0 20px}.iro-review-stage h2{font-size:clamp(22px,3vw,30px);margin:0 0 12px}.iro-review-stage p{color:#716b5e}.iro-review-empty{border:2px dashed #e4d9b9;border-radius:18px;padding:48px 20px;text-align:center;color:#6c665b;background:#fff}.iro-review-stack{position:relative;min-height:300px;perspective:1000px}.iro-review-card{position:absolute;inset:0;transform:translateY(calc(var(--layer)*13px)) scale(calc(1 - var(--layer)*.04));transition:transform .65s cubic-bezier(.2,1.35,.4,1),opacity .5s;z-index:calc(10 - var(--layer));background:#fff;border-radius:18px;box-shadow:0 15px 38px #29282017;padding:28px}.iro-review-card.is-active{transform:translateY(0) scale(1);z-index:20}@media(prefers-reduced-motion:reduce){.iro-review-card{transition:none}}
+
+/* v11.1: 기존 v9의 .iro-chart {height:14px;overflow:hidden} 충돌 방지 */
+.iro-calc .iro-result .iro-chart{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  height:auto;
+  min-height:0;
+  overflow:visible;
+  background:#fff;
+  border:1px solid #eee7d7;
+  border-radius:16px;
+  padding:19px 16px;
+  margin:18px 0 10px;
+  gap:13px;
+}
+.iro-calc .iro-result .iro-chart-header{display:block;position:static;line-height:1.5;margin:0 0 4px;white-space:normal}
+.iro-calc .iro-result .iro-bar-row{display:block;flex:none;width:100%}
+.iro-calc .iro-result .iro-bar-row[hidden]{display:none}
+.iro-calc .iro-result .iro-chart-note{display:block;line-height:1.55}
+@media(max-width:450px){.iro-calc .iro-result .iro-chart{padding:15px 12px}}

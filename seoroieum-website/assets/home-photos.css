@@ -1,0 +1,45 @@
+.editorial main > .hero:has(.with-photo) {
+  padding-block: clamp(24px, 4vw, 56px) !important;
+}
+.editorial main .home-opening.with-photo {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  grid-template-areas: "intro photo" "links photo";
+  gap: 20px clamp(24px, 5vw, 72px);
+}
+.with-photo .opening-text { grid-area: intro; align-self: end; }
+.with-photo .opening-text p { max-width: 23em; margin-bottom: 0; word-break: keep-all; }
+.with-photo .opening-links { grid-area: links; align-self: start; }
+.home-hero-photo {
+  grid-area: photo;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.home-photo-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-block: 20px 12px;
+}
+.home-photo-nav a { display: block; color: inherit; text-decoration: none; }
+.home-photo-nav img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.home-photo-nav span { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-block: 10px; font-weight: 650; }
+.home-photo-nav i { font-style: normal; font-weight: 400; color: var(--accent); }
+.home-photo-nav a:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: 3px; }
+.editorial main .secondary-directory { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 20px; }
+@media (max-width: 700px) {
+  .editorial main .home-opening.with-photo {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "photo" "links";
+    gap: 16px;
+  }
+  .home-hero-photo { aspect-ratio: 2.05 / 1; object-position: center 64%; }
+  .home-photo-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; }
+  .editorial main .secondary-directory { grid-template-columns: minmax(0, 1fr); }
+}
+
+#service-topics details { border-bottom: 1px solid var(--rule); }
+#service-topics summary { padding: 14px 0; font-weight: 650; cursor: pointer; }
+#service-topics summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

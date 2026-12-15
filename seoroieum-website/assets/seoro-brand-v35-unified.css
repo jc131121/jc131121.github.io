@@ -1,0 +1,64 @@
+/* v35: one canonical design scale for every page. Loaded LAST on all 65 pages. */
+:root{
+ --site-max:1100px;--site-gutter:24px;
+ --site-body:18px;--site-h1:clamp(36px,3.5vw,46px);
+ --site-h2:clamp(27px,2.6vw,32px);--site-h3:23px;
+ --site-section:68px;--site-card:26px;--site-hero:64px;
+}
+html{font-size:18px!important;-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+body{font-size:var(--site-body)!important;line-height:1.7!important;overflow-x:hidden}
+body :is(button,input,select,textarea){font-family:inherit}
+.container,main .container,header .container,footer .container{
+ width:calc(100% - var(--site-gutter)*2)!important;
+ max-width:var(--site-max)!important;
+ margin-left:auto!important;margin-right:auto!important;
+}
+main{min-width:0}
+main :is(.hero,.page-intro){padding-top:var(--site-hero)!important;padding-bottom:var(--site-hero)!important}
+main .section{padding-top:var(--site-section)!important;padding-bottom:var(--site-section)!important}
+main :is(.hero h1,.page-intro h1,h1){
+ font-size:var(--site-h1)!important;line-height:1.28!important;
+ letter-spacing:-.035em!important;word-break:keep-all;
+}
+main :is(.section h2,.content h2,.page-heading,h2){
+ font-size:var(--site-h2)!important;line-height:1.38!important;
+ letter-spacing:-.025em!important;word-break:keep-all;
+}
+main :is(.card h3,.content h3,h3){
+ font-size:var(--site-h3)!important;line-height:1.45!important;
+ word-break:keep-all;
+}
+main :is(p,li,dd,dt,summary,label){
+ font-size:var(--site-body)!important;line-height:1.72!important;word-break:keep-all;
+}
+main :is(.eyebrow,.kicker,.overline,.fine,small){font-size:15px!important;line-height:1.55!important}
+main :is(.card,.panel,.step-card){padding:var(--site-card)!important}
+main :is(.card,.panel,.step-card) :is(p,li){line-height:1.7!important}
+main :is(.btn,button,input,select,textarea){font-size:17px!important;line-height:1.5!important}
+main :is(.btn,button){min-height:48px}
+main .content{padding-bottom:var(--site-section)!important}
+main .content h2{margin-top:36px!important;margin-bottom:16px!important}
+main .content h3{margin-top:26px!important;margin-bottom:12px!important}
+main .breadcrumbs{font-size:14px!important}
+main :is(.price,.total){font-size:30px!important;line-height:1.35!important}
+main .grid{gap:16px!important}
+main :is(.page-intro,.hero) p{max-width:760px}
+.footer{padding-bottom:160px!important}
+.v22-action-dock a,.v22-action-dock .v23-dock-label{font-size:13px!important;line-height:1.35!important}
+@media(max-width:800px){
+ :root{
+ --site-gutter:18px;--site-body:17px;
+ --site-h1:clamp(31px,8vw,39px);--site-h2:clamp(24px,6vw,29px);
+ --site-h3:21px;--site-section:46px;--site-card:22px;--site-hero:42px;
+ }
+ html{font-size:17px!important}
+ main :is(.eyebrow,.kicker,.overline,.fine,small){font-size:14px!important}
+ main :is(.btn,button,input,select,textarea){font-size:16px!important}
+ main :is(.price,.total){font-size:27px!important}
+ .v22-action-dock a,.v22-action-dock .v23-dock-label{font-size:12px!important}
+ .footer{padding-bottom:155px!important}
+}
+@media(max-width:390px){:root{--site-gutter:16px;--site-h1:31px}}
+/* Exceptions: keep compact microcopy and specialized widget controls legible but compact */
+main :is(.iro-calc,.calculator) :is(.fine,.hint,small){font-size:14px!important}
+main :is(.badge,.label){font-size:14px!important}

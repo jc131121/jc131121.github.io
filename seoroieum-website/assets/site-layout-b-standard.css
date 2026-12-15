@@ -1,0 +1,59 @@
+/* V42: single canonical B-group page frame. Keep all brand/component CSS unchanged. */
+:root{--layout-width:1100px;--layout-gutter:24px;--layout-body:18px;--layout-h1:40px;--layout-h2:30px;--layout-h3:23px;--layout-section:60px;--layout-card:24px;--layout-topbar:70px}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:18px;-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-gutter:stable}
+body{margin:0;font-size:var(--layout-body);line-height:1.7;overflow-x:clip}
+body .topbar{width:100%;min-height:var(--layout-topbar)}
+body .topbar .toprow{height:var(--layout-topbar);min-height:var(--layout-topbar);padding-block:0}
+body .topbar .logo{font-size:23px;line-height:1.35}
+body .topbar .desktop-nav{font-size:15px;line-height:1.5}
+body :is(.topbar,.footer) .container,body main .container,body main .wrap,body main .inner{width:calc(100% - 2 * var(--layout-gutter));max-width:var(--layout-width);margin-inline:auto}
+body main{width:100%;max-width:none;margin:0;padding:0;min-width:0}
+/* B group first content wrapper is the canonical page frame */
+body main>.container:first-child{padding-top:30px;padding-bottom:30px}
+body main>.container:first-child>.breadcrumbs{margin:0 0 22px}
+body main>.container:first-child>.page-intro{padding:0;margin:0}
+/* A-group homepage hero uses B-group container geometry; preserve its original visuals */
+body main>.hero{padding:30px 0;margin:0}
+body main>.hero>.container{padding:0}
+body main :is(h1,.hero h1,.page-intro h1){font-size:var(--layout-h1);line-height:1.3;letter-spacing:-.03em;font-weight:800;margin:10px 0 16px;word-break:keep-all}
+body main :is(h2,.section h2,.content h2,.page-heading){font-size:var(--layout-h2);line-height:1.4;letter-spacing:-.025em;font-weight:800;word-break:keep-all}
+body main :is(h3,.card h3,.content h3){font-size:var(--layout-h3);line-height:1.45;letter-spacing:-.02em;font-weight:750;word-break:keep-all}
+body main :is(p,li,dd,dt){font-size:var(--layout-body);line-height:1.7;word-break:keep-all}
+body main :is(.eyebrow,.fine,.kicker,.overline,.breadcrumbs,small){font-size:15px;line-height:1.55}
+body main .section{padding-block:var(--layout-section)}
+body main .content{padding-bottom:var(--layout-section)}
+body main :is(.card,.panel,.step-card){padding:var(--layout-card)}
+body main :is(button,.btn,input,select,textarea){font-size:16px}
+body main :is(.price,.total){font-size:30px}
+body main :is(.hero p,.page-intro p){max-width:760px}
+body .footer{padding-bottom:160px}
+body .iro-sticky-triple a,body .iro-sticky-triple button{min-height:63px}
+body .iro-sticky-triple b{font-size:12px}body .iro-sticky-triple span{font-size:13px}
+body :is(img,svg,video,canvas){max-width:100%}
+body main :is(.grid,.v17-results,.v17-promise-grid,.v17-lens)>*{min-width:0}
+/* prevent device/browser text auto enlargement between pages */
+@media(max-width:800px){
+ :root{--layout-gutter:20px;--layout-body:17px;--layout-h1:34px;--layout-h2:26px;--layout-h3:21px;--layout-section:44px;--layout-card:20px;--layout-topbar:64px}
+ html{font-size:17px}
+ body .topbar .logo{font-size:21px}
+ body main>.container:first-child{padding-top:24px;padding-bottom:24px}
+ body main>.hero{padding:24px 0}
+ body main :is(.eyebrow,.fine,.kicker,.overline,.breadcrumbs,small){font-size:14px}
+ body main :is(.price,.total){font-size:27px}
+ body .iro-sticky-triple b{font-size:11px}body .iro-sticky-triple span{font-size:12px}
+}
+@media(max-width:420px){:root{--layout-gutter:18px;--layout-h1:32px;--layout-h2:25px}}
+/* Enforce the page frame as a single last-resort rule, without changing page-specific art and components. */
+html{font-size:var(--layout-body)!important}
+body{font-size:var(--layout-body)!important}
+body .topbar .toprow{height:var(--layout-topbar)!important;min-height:var(--layout-topbar)!important}
+body .topbar .logo{font-size:23px!important}
+body main .container,body main .wrap,body main .inner,body :is(.topbar,.footer) .container{width:calc(100% - 2 * var(--layout-gutter))!important;max-width:var(--layout-width)!important;margin-inline:auto!important}
+body main :is(h1,.hero h1,.page-intro h1){font-size:var(--layout-h1)!important}
+body main :is(h2,.section h2,.content h2,.page-heading){font-size:var(--layout-h2)!important}
+body main :is(h3,.card h3,.content h3){font-size:var(--layout-h3)!important}
+body main :is(p,li,dd,dt){font-size:var(--layout-body)!important}
+body main>.container:first-child{padding-top:30px!important;padding-bottom:30px!important}
+body main>.hero{padding:30px 0!important}
+@media(max-width:800px){body .topbar .logo{font-size:21px!important}body main>.container:first-child{padding-top:24px!important;padding-bottom:24px!important}body main>.hero{padding:24px 0!important}}

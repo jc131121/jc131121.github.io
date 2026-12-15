@@ -1,0 +1,36 @@
+/* v30 — shared typography, spacing and floating controls */
+:root{--v30-ink:#292721;--v30-muted:#665e53;--v30-paper:#fffaf0;--v30-line:#e9e0d0}
+html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-size:16px;line-height:1.65;color:var(--v30-ink);overflow-x:hidden;padding-bottom:145px!important}
+body,button,input,select,textarea{font-family:inherit}
+.page-intro,.hero,.section{box-sizing:border-box}
+.page-intro h1,.hero h1{font-size:clamp(30px,4.5vw,48px)!important;line-height:1.22!important;letter-spacing:-.035em;word-break:keep-all}
+.section h2{font-size:clamp(23px,3vw,32px)!important;line-height:1.3!important;word-break:keep-all}
+.card h3{font-size:clamp(17px,1.9vw,21px)!important;line-height:1.45}
+.page-intro p,.hero p,.section p{line-height:1.75;word-break:keep-all}
+.container{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.section{padding-block:clamp(40px,6vw,76px)}
+.v22-action-dock{z-index:100!important;bottom:calc(12px + env(safe-area-inset-bottom))!important}
+.v28-consult-float{z-index:99!important;bottom:calc(112px + env(safe-area-inset-bottom))!important}
+.footer{padding-bottom:150px!important}
+.iro-stack-scene,.iro-review-stage{min-width:0;max-width:100%}
+.iro-stack-card{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.iro-stack-card p{line-height:1.65}
+.iro-stack-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media(max-width:800px){
+ body{font-size:15px;padding-bottom:135px!important}
+ .container{width:calc(100% - 32px)}
+ .page-intro h1,.hero h1{font-size:clamp(28px,7.2vw,38px)!important}
+ .section h2{font-size:clamp(22px,5.7vw,29px)!important}
+ .page-intro p,.hero p,.section p{font-size:15px}
+ .section{padding-block:40px}
+ .v22-action-dock{bottom:calc(8px + env(safe-area-inset-bottom))!important}
+ .v22-action-dock a{min-height:58px!important;font-size:11px!important;line-height:1.3!important}
+ .v22-action-dock .v23-dock-label{font-size:11px!important}
+ .v28-consult-float{bottom:calc(93px + env(safe-area-inset-bottom))!important;right:12px!important;padding:10px 14px!important;font-size:13px!important}
+ .footer{padding-bottom:135px!important}
+ .iro-stack-layout{max-width:100%;min-width:0}
+ .iro-stack-scene{width:100%;max-width:100%}
+}
+@media(max-width:380px){.v22-action-dock a,.v22-action-dock .v23-dock-label{font-size:10px!important}.v28-consult-float{font-size:12px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

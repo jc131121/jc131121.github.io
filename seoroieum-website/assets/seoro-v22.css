@@ -1,0 +1,18 @@
+/* 서로이음상조 v22 — spacious mobile-first refinements */
+:root{--v22-yellow:#FFE36A;--v22-ink:#24241f}
+body{padding-bottom:92px!important}
+.v22-action-dock{position:fixed;z-index:1000;left:50%;transform:translateX(-50%);bottom:12px;width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px;background:rgba(255,255,255,.97);border:1px solid #e7dec9;border-radius:20px;box-shadow:0 9px 32px #2222;backdrop-filter:blur(12px)}
+.v22-action-dock a{min-height:50px;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;text-decoration:none!important;font-weight:750;font-size:13px;line-height:1.25;color:var(--v22-ink);background:#fff9e8;border-radius:13px;padding:9px 5px}
+.v22-action-dock a:nth-child(2){background:var(--v22-yellow)}
+.v22-action-dock a:focus-visible{outline:3px solid #856200;outline-offset:2px}
+.card-icon{display:block;font-size:25px;margin-bottom:14px;line-height:1.1}
+main .card{padding:24px!important} main .card p{font-size:14px;line-height:1.6}
+main .section{padding-top:46px;padding-bottom:46px}
+.v22-review-note{margin:20px auto;padding:12px 18px;max-width:1000px;border-radius:14px;background:#fff4d8;color:#5d4b22}
+@media(max-width:700px){body{padding-bottom:94px!important}.v22-action-dock{bottom:8px;width:calc(100% - 16px);padding:6px;gap:5px;border-radius:16px}.v22-action-dock a{font-size:11px;min-height:52px;flex-direction:column;gap:2px;padding:6px 2px}.v22-action-dock a span:first-child{font-size:19px}.hero h1,.page-intro h1{font-size:clamp(28px,7.3vw,38px)!important;line-height:1.28!important;overflow-wrap:break-word}main .section{padding-top:34px;padding-bottom:34px} .v17-block{padding:22px!important}.v17-tabs{gap:6px!important}}
+@media(prefers-reduced-motion:reduce){.v22-action-dock *{transition:none!important;animation:none!important}}
+
+/* v23: concise two-line fixed action labels */
+.v22-action-dock .v23-dock-label{display:block;line-height:1.35;word-break:keep-all}
+.v22-action-dock a{min-height:64px}
+@media(max-width:700px){.v22-action-dock a{min-height:65px;font-size:10.5px;gap:3px}.v22-action-dock .v23-dock-label{font-size:10.5px}}

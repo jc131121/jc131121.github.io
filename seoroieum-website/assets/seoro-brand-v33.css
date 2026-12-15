@@ -1,0 +1,9 @@
+/* 상담 연동 버튼: 모바일에서도 충분한 터치 영역 */
+.consult-contact-actions{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0}
+.consult-contact-actions .btn{min-height:50px;display:flex;justify-content:center;align-items:center;text-align:center;font-size:16px}
+.consult-contact-actions .contact-pending{opacity:.55;cursor:not-allowed;background:#f2f0eb;color:#777;border-color:#ddd}
+.consult-summary{padding:12px 14px;border:1px solid #e4dccb;border-radius:14px;background:#fffdf8}
+.consult-summary summary{cursor:pointer;font-weight:700}
+.consult-summary p{white-space:pre-line;line-height:1.7;margin:10px 0 0}
+.contact-help{font-size:14px;line-height:1.6;color:#665f52}
+@media(min-width:600px){.consult-contact-actions{grid-template-columns:1fr 1fr}}

@@ -1,0 +1,34 @@
+
+/* V38 - cross-page layout contract; no per-page font or spacing variations */
+:root{--site-content:1100px;--site-pad:24px;--site-text:18px;--site-h1:40px;--site-h2:30px;--site-h3:23px;--site-section:60px;--site-card:24px;--site-intro:42px}
+html{font-size:18px!important;-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important;scrollbar-gutter:stable}
+*,*::before,*::after{box-sizing:border-box}
+body{font-size:var(--site-text)!important;line-height:1.7!important;margin:0!important;overflow-x:hidden}
+body .site-frame{width:100%;min-width:0;max-width:none}
+body :is(.container, .wrap, .inner){max-width:var(--site-content)!important}
+body :is(.container,header .container,main .container,footer .container){width:calc(100% - 2 * var(--site-pad))!important;margin-left:auto!important;margin-right:auto!important}
+main{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+main > .container{padding-left:0!important;padding-right:0!important}
+main .hero,main .page-intro{padding-top:var(--site-intro)!important;padding-bottom:var(--site-intro)!important;margin-top:0!important;margin-bottom:0!important}
+main :is(h1,.hero h1,.page-intro h1){font-size:var(--site-h1)!important;line-height:1.3!important;letter-spacing:-.03em!important;font-weight:800!important;margin-top:10px!important;margin-bottom:16px!important}
+main :is(h2,.section h2,.content h2){font-size:var(--site-h2)!important;line-height:1.4!important;letter-spacing:-.02em!important;font-weight:800!important;margin-top:12px!important;margin-bottom:18px!important}
+main :is(h3,.card h3,.content h3){font-size:var(--site-h3)!important;line-height:1.45!important;font-weight:750!important;margin-top:10px!important;margin-bottom:12px!important}
+main :is(p,li,dd,dt,blockquote,.lead,.sub,.intro-text){font-size:var(--site-text)!important;line-height:1.7!important;word-break:keep-all!important}
+main :is(.eyebrow,.kicker,.fine,.overline,.breadcrumbs,small){font-size:15px!important;line-height:1.55!important}
+main :is(.section,section.section){padding-top:var(--site-section)!important;padding-bottom:var(--site-section)!important}
+main :is(.card,.panel,.step-card){padding:var(--site-card)!important}
+main :is(button,.btn,input,select,textarea){font-size:16px!important}
+main :is(.price,.total){font-size:30px!important}
+main .page-intro.iro-art-intro{min-height:260px!important}
+main .hero .container.iro-hero-art{min-height:260px!important}
+main :is(.hero,.page-intro) p{max-width:760px!important}
+.topbar .toprow{min-height:70px!important}
+.footer{padding-bottom:160px!important}
+@media(max-width:800px){
+ :root{--site-pad:20px;--site-text:17px;--site-h1:34px;--site-h2:26px;--site-h3:21px;--site-section:44px;--site-card:20px;--site-intro:30px}
+ html{font-size:17px!important}
+ .topbar .toprow{min-height:64px!important}
+ main .page-intro.iro-art-intro,main .hero .container.iro-hero-art{min-height:0!important}
+ main :is(.eyebrow,.kicker,.fine,.overline,.breadcrumbs,small){font-size:14px!important}
+}
+@media(max-width:420px){:root{--site-pad:18px;--site-h1:32px;--site-h2:25px}}

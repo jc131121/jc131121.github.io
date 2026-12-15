@@ -1,0 +1,36 @@
+
+[hidden]{display:none!important}
+.offer-prices,.service-rows{max-width:780px;margin:0 auto 32px}
+.offer-prices{background:#faf7ed;padding:14px 20px;border-radius:16px}
+.offer-prices>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0;font-variant-numeric:tabular-nums}
+.offer-prices>div:last-child{border-top:1px solid #e1dcca;margin-top:8px;padding-top:10px;font-weight:700}
+.offer-prices strong{font-size:clamp(20px,4vw,28px);color:#305147}
+#package-details .container{max-width:810px}
+#package-details h2{font-size:1.3rem;line-height:1.45;margin:30px 0 10px}
+.service-rows>div{border-bottom:1px solid #ece7dc;padding:14px 0;display:grid;grid-template-columns:32% 1fr;gap:8px;align-items:center}
+.service-rows dt{display:flex;align-items:center;gap:8px;font-weight:700}
+.service-rows dt img{object-fit:contain;flex:none}
+.service-rows dt a:hover{text-decoration:underline}
+.service-rows dd{margin:0;color:#504e46}
+.flat-product-grid,#v17-products .v17-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.flat-product-card .flat-price{margin-top:auto}
+#v17-products button{min-width:0;padding:12px 8px;word-break:keep-all;line-height:1.45}
+#v17-products .v17-price{font-size:1.7rem;color:#305147;font-weight:700}
+#v17-products .v17-number{font-size:1.05rem;letter-spacing:0}
+.iro-packages button{word-break:keep-all}
+@media(max-width:940px){
+.flat-product-grid,#v17-products .v17-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.flat-product-grid .flat-product-card{display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 12px}
+}
+@media(max-width:600px){
+.flat-product-grid{grid-template-columns:1fr;gap:12px}
+.flat-product-grid .flat-product-card{display:grid;text-align:left;grid-template-areas:"title price" "sub sub" "link link";grid-template-columns:1fr auto;padding:16px 18px;gap:4px}
+.flat-product-card .flat-card-subtitle{font-size:15px;min-height:auto}
+.flat-product-card .flat-price{font-size:20px}
+.flat-product-card .flat-more{font-size:14px}
+.service-rows>div{grid-template-columns:37% 1fr;font-size:15px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.service-rows dt{gap:5px}
+.service-rows dt img{height:23px;width:23px}
+#v17-products button{font-size:14px}
+.offer-prices{padding:12px 14px}
+}

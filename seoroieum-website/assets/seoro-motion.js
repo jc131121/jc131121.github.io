@@ -1,0 +1,1 @@
+(()=>{const m=window.matchMedia('(prefers-reduced-motion: reduce)');if(m.matches)return;document.querySelectorAll('.iro-step').forEach(x=>{x.addEventListener('focusin',()=>x.style.setProperty('box-shadow','0 8px 30px rgba(90,70,10,.10)'));x.addEventListener('focusout',()=>x.style.removeProperty('box-shadow'))})})();
