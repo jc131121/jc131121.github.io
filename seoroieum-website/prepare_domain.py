@@ -18,7 +18,8 @@ root = Path(__file__).resolve().parent
 sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 for page in sorted(root.rglob('index.html')):
     path = page.relative_to(root).as_posix()
-    url = origin if path == 'index.html' else origin + path
+    # Cloudflare Pages redirects index.html to the containing directory.
+    url = origin + path.removesuffix('index.html')
     source = page.read_text(encoding='utf-8')
     source = re.sub(r'<link rel="canonical" href="[^"]*"/>', f'<link rel="canonical" href="{url}"/>', source)
     pattern = r'<script type="application/ld\+json">(.*?)</script>'
@@ -29,7 +30,9 @@ for page in sorted(root.rglob('index.html')):
         if 'item' in item:
             # Root-relative identity is preserved even when rebinding a previous domain.
             target = urlsplit(urljoin(url, item['item'])).path
-            item['item'] = origin if target in ('/','/index.html') else origin + target.lstrip('/')
+            if target.endswith('/index.html'):
+                target = target.removesuffix('index.html')
+            item['item'] = origin + target.lstrip('/')
     source = source[:match.start(1)] + json.dumps(schema,ensure_ascii=False) + source[match.end(1):]
     page.write_text(source,encoding='utf-8')
     if 'content="noindex,follow"' not in source:
