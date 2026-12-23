@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8fc">
+<title>서로 99와 이음 198 상조상품 비교 | 서로이음상조</title>
+<meta name="description" content="서로이음상조 서로 99와 이음 198의 음식관리사, 상복, 발인 차량을 비교하고 99만원 상품의 포함 내역과 장례식장·화장·장지 비용을 구분해 보세요.">
+<style>
+:root{--forest:#174c3d;--ink:#213e35;--sage:#edf3eb;--ivory:#f6f8fc;--edge:#dce4db;--muted:#52665d;--gold:#885728}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.68 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;letter-spacing:-.03em;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid #bf7736;outline-offset:3px}
+header{border-bottom:1px solid var(--edge);background:#fffdf8}
+.wrap{width:min(100% - 36px,860px);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-block:10px;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:750;color:var(--forest)}
+nav a:last-child{font-size:.89rem;letter-spacing:.01em}
+.hero{padding:38px 0 22px;position:relative;isolation:isolate}
+.art{position:absolute;top:19px;right:0;width:clamp(68px,19vw,132px);z-index:-1}
+.kicker{color:#496a56;font-weight:700;letter-spacing:.02em;font-size:.875rem}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1,h2{line-height:1.36;letter-spacing:-.052em;text-wrap:balance}
+h1{font-size:clamp(1.62rem,6.6vw,2.55rem);margin:12px 0 16px;color:var(--forest)}
+h1 span{display:block}
+.hero p{max-width:36em;color:var(--muted);text-wrap:pretty}
+h2{font-size:clamp(1.27rem,4.6vw,1.55rem);margin-bottom:14px}
+h3{font-size:1.03rem}
+section{margin:34px 0}
+.card{border-radius:20px;background:#fff;border:1px solid var(--edge);box-shadow:0 7px 20px #30563a07;overflow:hidden}
+.comparison{margin:0}
+table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:.94rem;line-height:1.52;text-align:center}
+th,td{padding:15px 5px;border-bottom:1px solid #e7ece5}
+thead th{background:var(--sage);color:var(--forest);font-size:1rem}
+thead th:first-child{width:26%;font-size:.86rem;font-weight:600}
+thead th:nth-child(2){background:var(--forest);color:white}
+thead strong{display:block;font-size:clamp(1.2rem,5.3vw,1.63rem);line-height:1.4;letter-spacing:-.045em}
+tbody td:nth-child(2){background:#f6faf5}
+tbody th{font-size:.885rem;color:var(--muted)}
+tbody tr:last-child>*{border-bottom:none}
+td b{color:var(--forest);font-size:1.08rem}
+.note{margin-top:12px;font-size:.925rem;color:var(--muted)}
+.tip{padding:19px 18px;margin-top:16px;background:var(--sage);border-radius:16px}
+.tip p{color:#395649;margin-top:5px}
+.items{padding:4px 18px}
+.items div{padding:15px 0;border-bottom:1px solid #eaeee9}
+.items div:last-child{border:0}
+dt{font-weight:760;color:var(--forest);margin-bottom:3px}dd{font-size:.95rem;color:var(--muted)}
+.separate{background:#fff4e2;border:1px solid #efdfc6;border-radius:18px;padding:18px;margin-top:16px}
+.separate h3{color:var(--gold)}ul{padding-left:1.17em;margin-top:8px}li{margin-bottom:5px}li::marker{color:#ae8046}
+.faq{padding:0 18px}
+details+details{border-top:1px solid #e4e9e1}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;line-height:1.55;padding:17px 0;font-weight:720;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.3rem;line-height:1;color:#46705c}
+details[open] summary:after{content:"−"}
+details p{padding:0 0 18px;color:var(--muted);font-size:.96rem}
+.callout{background:var(--forest);color:#fff;border-radius:20px;padding:23px 20px;margin-bottom:24px}
+.callout h2{margin-bottom:8px}.callout p{font-size:.96rem;color:#e0eee6}
+.actions{display:grid;gap:10px;margin-top:19px}
+.actions a{display:flex;align-items:center;justify-content:center;text-align:center;background:#fffdf6;color:var(--forest);border-radius:12px;min-height:51px;padding:10px;font-weight:760}
+.actions a:last-child{color:white;background:transparent;border:1px solid #a4c2b5}
+footer{color:var(--muted);text-align:center;font-size:.9rem;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+footer a{display:inline-block;padding:12px 4px;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:640px){.hero{padding:54px 0 30px}.wrap{width:min(100% - 72px,860px)}.art{top:38px}.items,.faq{padding-inline:27px}.items div{display:grid;grid-template-columns:150px 1fr;gap:10px}.actions{grid-template-columns:1fr 1fr}.tip,.separate,.callout{padding:24px 28px}table,tbody th{font-size:1rem}th,td{padding:19px 12px}section{margin:42px 0}}
+@media(max-width:354px){.wrap{width:calc(100% - 26px)}.hero{padding-top:26px}.art{opacity:.53;top:8px}table,tbody th{font-size:.86rem}thead th{font-size:.91rem}.items,.faq{padding-inline:14px}}
+@media print{details>p{display:block!important}.actions,nav{display:none}.card,.separate{break-inside:avoid}body{background:white}}
+</style>
+<link rel="icon" type="image/webp" href="/assets/seoro/seroeum-logo.webp"/><style>
+.seoro-seal{display:inline-flex!important;align-items:center;justify-content:center;vertical-align:middle;width:1.48em;height:1.48em;flex:none;background:#fff;border-radius:50%;overflow:hidden;margin-right:.25em;line-height:1}
+.seoro-seal img{display:block!important;position:static!important;flex:none!important;max-width:none!important;width:126%!important;height:auto!important;object-fit:contain!important;border-radius:0!important;margin:0!important;transform:translate(1%,-4%)}
+</style><link rel="stylesheet" href="/assets/site/brand.css"><link rel="canonical" href="https://seroeumfuneral.co.kr/compare/"><style>/* v18. Break Korean on word boundaries. Preserve natural zoom and long-name wrapping. */
+.kr-unit,.kr-line{display:inline;font:inherit;color:inherit;letter-spacing:inherit}
+@media(max-width:760px){
+ h1,h2,h3,.sc-title,.sc-summary,.estimate,.reading,.iro-calc,.iro-row,.iro-step,.iro-result,p,dd,dt,summary,th,td,li,button{
+ word-break:keep-all;overflow-wrap:anywhere;line-break:strict;hyphens:none}
+ h1,h2,h3,.sc-title,.lead,.sc-summary,.hero p,.estimate p,.aside,.help p,summary{ text-wrap:balance }
+ .reading p,.card p,.iro-hint,dd,.iro-step p,.iro-row small{ text-wrap:pretty }
+ body .kr-unit,body .kr-line{font:inherit;color:inherit;letter-spacing:inherit;max-width:100%;margin:0;padding:0;display:inline-block;vertical-align:baseline;word-break:keep-all;white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
+ body .kr-line{display:block}
+ .home .estimate p,.home .plans .aside,.home .lead,.home .welcome p,.sc-grid .sc-summary,.iro-row small,.iro-step p,.iro-hint,#iro-duration-note{line-height:1.7}
+ .home .estimate p+p{margin-top:12px}
+ .home .estimate-detail p strong:first-child,#iro-duration-note strong:first-child{line-height:1.9}
+ .home .estimate .cost-list dd,.home .estimate .cost-list dt{margin:0;padding:10px 0;align-self:stretch;border-bottom:1px solid rgba(69,91,88,.14);line-height:1.55}
+ .home .estimate .cost-list dd{padding-left:6px;text-align:right;font-variant-numeric:tabular-nums}
+ .home .estimate .cost-list small{word-break:keep-all;line-height:1.6}
+ .iro-row>span{min-width:0;padding-right:6px}
+ .iro-row strong{font-variant-numeric:tabular-nums;flex-shrink:0}
+ .sc-grid .sc-copy{min-width:0;align-content:start}
+ .sc-grid .sc-title{line-height:1.46;letter-spacing:-.032em}
+ .seroeum .updates .sc-grid .sc-card{display:grid;grid-template-columns:27% minmax(0,1fr);gap:14px;align-items:start}
+ .seroeum .updates .sc-grid .sc-media{width:100%;aspect-ratio:1}
+ .seroeum .updates .sc-grid .sc-copy{row-gap:7px}
+ .seroeum .updates .sc-summary{letter-spacing:-.018em}
+ .home .estimate h2{font-variant-numeric:tabular-nums}
+ .seroeum .opening h1,.incheon .welcome h1{line-height:1.42}
+ .home .estimate .cost-list{grid-template-columns:minmax(0,1fr) max-content}
+}
+@media(max-width:365px){
+ .seroeum .updates .sc-grid .sc-card{grid-template-columns:max(78px,25%) minmax(0,1fr);gap:10px}
+ .home .estimate .cost-list{font-size:14px;padding:5px 8px}
+ .seroeum .updates .sc-title{font-size:16px}
+}
+@supports not (aspect-ratio:1){@media(max-width:760px){.seroeum .updates .sc-grid .sc-media{padding-top:100%;height:0}}}
+</style><style id="reading22">h1,.se-title,.se-reading p,.estimate p,.lead,.answer22{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}h1,.se-title{text-wrap:balance}.line22{display:block;line-height:1.65}.se-reading img.se-photo{height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;max-width:100%}.se-reading img.se-photo[src$=".svg"]{max-width:550px;margin:18px auto}.estimate .line22{font-size:1rem}.answer22{line-height:1.7}.answer22 strong{white-space:nowrap}</style><link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+</head>
+<body class="compare-view">
+<header><nav class="wrap" aria-label="주요 메뉴"><a href="/" aria-label="서로이음상조 홈"><span class="seoro-seal" aria-hidden="true"><img width="106" height="104" alt="" src="/assets/seoro/seroeum-logo.webp"/></span>서로이음상조</a><a href="tel:16662728">1666-2728</a></nav></header><div class="wrap" style="padding-block:10px"><a href="/funeral-halls/">장례식장 찾기</a></div>
+<main class="wrap">
+<div class="hero">
+<svg class="art" viewBox="0 0 120 116" aria-hidden="true"><circle cx="67" cy="46" r="39" fill="#e6effe"/><path d="M38 104Q54 79 83 19M58 73 93 56M49 85 27 60M69 51 56 26" fill="none" stroke="#7297cb" stroke-width="2"/><path d="M48 86Q18 81 15 48Q43 52 48 86M58 74Q76 44 108 53Q98 76 58 74M68 52Q44 35 52 14Q72 24 68 52M77 35Q72 10 94 5Q96 26 77 35" fill="#98b39b"/></svg>
+<div class="kicker">서로이음상조 · 상조상품 비교</div>
+<h1>서로 99와 이음 198<span>어떤 차이가 있나요?</span></h1><p class="answer22"><span class="line22"><strong>99만원과 198만원은 상조상품 가격입니다.</strong></span><span class="line22">빈소료·음식비·화장비·장지비는 별도입니다.</span></p></div>
+<section class="comparison" aria-label="두 상품의 가격과 구성">
+<div class="card">
+<table aria-label="서로 99와 이음 198의 상조비 및 기본 제공 내역">
+<thead><tr><th scope="col">상조비</th><th scope="col">서로 99<strong>99만원</strong></th><th scope="col">이음 198<strong>198만원</strong></th></tr></thead>
+<tbody>
+<tr><th scope="row">음식관리사</th><td><b>2명</b></td><td><b>4명</b></td></tr>
+<tr><th scope="row">상복 대여</th><td>6벌</td><td>10벌</td></tr>
+<tr><th scope="row">발인 차량</th><td>버스 또는<br>리무진 중 1대</td><td>두 대 모두 또는<br>한 대만 선택</td></tr>
+</tbody></table>
+</div>
+
+<p class="note">이음 198은 버스와 리무진을 모두 쓰면 왕복 150km, 둘 중 한 대만 쓰면 왕복 300km까지 지원합니다. 고인 전용 리무진은 첫 장지까지 운행합니다. <a href="/products/standard/">제공 조건 확인</a></p>
+<div class="tip"><h3>조문객이 100명이라면?</h3><p>100명이 오셔도 식사 시간이 나뉘면 <span class="kr-unit">서로 99에</span> 포함된 <span class="kr-unit">음식관리사 2명으로</span> 충분할 수 있어요. 1명만 더 필요할 때는 8시간에 <span class="kr-unit">10만원을</span> 추가해 상조비 <span class="kr-unit">109만원으로</span> 진행하는 방법도 있습니다. 음식값은 별도예요. 상복과 차량도 더 필요하다면 <span class="kr-unit">이음 198과</span> <span class="kr-unit">비교해 보세요.</span></p><p><a href="/articles/guide/staff/">실제 가족장이 서로 99를 선택한 이유 →</a></p></div>
+<div class="tip"><h3>이음 198은 언제 유리할까요?</h3><p>조문객이 150명 이상으로 예상되거나 저녁에 식사가 몰릴 때, 가족이 많아 상복이 더 필요할 때 <span class="kr-unit">비교해 보세요.</span> <span class="kr-unit">음식관리사 4명과</span> <span class="kr-unit">상복 10벌이</span> 포함됩니다.</p><p>버스와 리무진이 모두 필요하거나 장지가 멀어 한 대를 길게 운행할 때도 살펴보세요. <span class="kr-unit">서로 99에</span> 필요한 인력·상복·차량 비용을 더한 견적과 <span class="kr-unit">이음 198의</span> 견적을 같은 조건으로 비교하면 추가 부담을 <span class="kr-unit">줄일 수 있습니다.</span></p></div>
+</section>
+<section>
+<h2><span class="kr-unit">서로 99에</span> 무엇이 포함되나요?</h2>
+<dl class="card items">
+<div><dt>인력 지원</dt><dd>장지까지 동행하는 장례지도사, 입관 지원, <span class="kr-unit">음식관리사 2명,</span> 요청 시 운구 지원 1~2명</dd></div>
+<div><dt>고인 용품</dt><dd>가진수의, 오동나무관, 도자기함 또는 목함</dd></div>
+<div><dt>입관 용품</dt><dd>명정, 습신, 예단, 입관꽃장식, 고인 메이크업, 결관바(소창), 수세포, 탈지면, 알코올, 종교별 용품</dd></div>
+<div><dt>유족 용품</dt><dd>필요 시 <span class="kr-unit">상복 6벌</span> 대여, 완장, 가슴 리본, 머리핀, 운구장갑</dd></div>
+<div><dt>빈소 접객 용품</dt><dd>A3 영정사진, 일회용품, 조의록, 종교별 위패·명패, 향, 양초<br><small>영정사진 제작 기간과 일회용품 수량, 제공 지역은 접수 전에 확인해 주세요.</small></dd></div>
+<div><dt>차량 지원</dt><dd>관내 차량 지원과 발인용 장의버스 또는 리무진 중 한 대</dd></div>
+<div><dt>추가 서비스</dt><dd>부고 문자, 장지 할인 안내, 협약 장례식장 빈소 할인 안내, 상속·재산 관련 무료 법률상담 지원</dd></div>
+</dl>
+<div class="separate"><h3>가족이 별도로 준비할 비용</h3><ul><li>빈소·안치실·입관실 등 시설 사용료</li><li>장례식장 음식비와 추가 주문 비용</li><li>빈소 제단 꽃장식</li><li>화장비와 장지 비용</li></ul><p>입관할 때 사용하는 꽃장식은 <span class="kr-unit">서로 99에</span> 포함되지만, 빈소 제단의 꽃장식은 별도입니다.</p></div>
+</section>
+<section>
+<h2>상담 전에 자주 묻는 질문</h2>
+<div class="card faq">
+<details open><summary>이미 가입한 다른 상조와 어떻게 비교하나요?</summary><p>기존 계약서에서 총 납입금, 남은 납입금과 행사 때 따로 낼 비용을 확인하세요. 같은 인원과 시간으로 맞추고 상복 추가, 차량 초과 거리, 미사용 품목 처리 조건도 비교하세요. 계약을 바꿀 때는 해약 환급금도 먼저 확인하세요.</p></details>
+<details><summary>음식관리사 비용은 언제 추가되나요?</summary><p>기본 인원보다 더 필요하거나 약정 시간을 넘기면 추가 비용이 생길 수 있습니다. 계약 전에 한 분당 지원 시간, 시작 시각, 연장 요금과 인원 추가 단가를 확인하세요. 음식관리사 지원과 실제 음식값은 별개입니다.</p></details>
+<details><summary><span class="kr-unit">장지가 멀고 차 한 대만 필요하면</span> <span class="kr-unit">어떻게 하나요?</span></summary><p><span class="kr-unit">이음 198에서</span> 장의버스 또는 리무진 한 대만 선택하면 <span class="kr-unit">왕복 300km까지</span> 이용할 수 있습니다. <span class="kr-unit">서로 99는</span> 한 대를 선택해 <span class="kr-unit">왕복 150km까지</span> 이용합니다. 장례식장부터 화장장과 장지까지의 경로를 알려주시고, 초과 요금과 통행료가 어떻게 계산되는지 견적서에서 확인하세요.</p></details>
+<details><summary>빈소 사용료는 모두 할인되나요?</summary><p>협약 장례식장이라도 빈소와 이용 조건에 따라 적용 여부가 달라질 수 있습니다. 원하는 호실의 할인 전후 금액을 확인하고 안치실과 입관실 요금도 따로 물어보세요.</p></details>
+<details><summary><span class="kr-unit">장례식장에서 직접 진행하면</span> <span class="kr-unit">더 저렴한가요?</span></summary><p>빈소·이용시간·음식·상복 수량·인력·차량을 같은 조건으로 견적 받으세요. 중복 항목 없이 추가비까지 합산해 비교하세요.</p></details>
+<details><summary>계약 전에 어떤 조건을 더 <span class="kr-unit">확인해야 하나요?</span></summary><p>상복을 추가할 때의 가격, 사용하지 않는 품목의 공제 여부와 장례 일정 변경 시 비용을 확인하세요. 취소 시점에 따른 출동비와 수수료도 서면으로 받아 두시면 좋습니다.</p></details>
+</div>
+</section>
+<section class="callout">
+<h2>장례 전체 비용이 궁금하신가요?</h2>
+<p>장례식장과 조문객 수를 정하셨다면 예상 비용을 계산해 보세요. 실제 정산액은 이용 조건에 따라 달라집니다.</p>
+<div class="actions"><a href="/cost/calculator/">장례비용 계산하기 →</a><a href="tel:16662728">전화 상담 1666-2728</a></div>
+</section>
+</main>
+<footer class="wrap"><a href="/">서로이음상조 홈으로 돌아가기</a><div class="se-company-info" id="company-info" role="group" aria-label="사업자 정보">
+<div class="se-company-brand"><img src="/assets/seoro/seroeum-logo.webp" alt="" width="106" height="104"><strong>서로이음상조</strong></div>
+<div class="se-company-row">상호 : 서로이음상조</div>
+<div class="se-company-row">사업자등록번호 : 176-96-01560</div>
+<div class="se-company-row">통신판매업 : 2024-인천서구-2045호</div>
+<div class="se-company-row">대표자명 : 고미영</div>
+<div class="se-company-row">주소 : 인천광역시 서구<br>연희로42번길 11, 2·3층(연희동)</div>
+<div class="se-company-row se-company-phone">대표번호 : <a href="tel:16662728">1666-2728</a></div>
+</div></footer>
+</body></html>

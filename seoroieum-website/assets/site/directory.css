@@ -1,0 +1,88 @@
+.region-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px auto 24px;max-width:740px}
+.region-pair a,.seroeum .region-pair a,.sc-page .region-pair a{min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 3px;border:1px solid #c9d7ea;color:#16437b;background:#fff;text-decoration:none;border-radius:10px;font-weight:700;font-size:clamp(14px,3.9vw,16px);letter-spacing:-.04em}
+.region-pair a[aria-current]{background:#102b50;color:white;border-color:#102b50}
+.region-pair a:not([aria-current]):hover,.directory .areas a:hover,.directory .place:hover{background:#eff5fc;border-color:#6081ae}
+.seroeum .directory{width:min(90%,840px);margin:0 auto;padding:8px 0 30px}
+.directory .region-pair{max-width:none}
+.directory h1{margin:10px 0 9px;font-weight:800;letter-spacing:-.055em;font-size:clamp(25px,6.75vw,36px);line-height:1.36;text-wrap:balance}
+.directory .intro,.directory .muted,.directory small{font-size:15px;color:#485e77;line-height:1.7}
+.directory .crumb{display:flex;align-items:center;flex-wrap:wrap;column-gap:8px;font-size:14px;color:#204d87}
+.directory .crumb a,.directory .back{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.directory h2,.directory .headline{font-size:20px;line-height:1.5;margin:26px 0 12px;font-weight:750;letter-spacing:-.04em}
+.directory .find{margin-top:20px;border:1px solid #b4c6df;border-radius:12px;display:flex;align-items:center;gap:9px;padding:0 14px;min-height:52px}
+.directory .find:focus-within{outline:2px solid #285797}
+.directory .find input{padding:0;min-width:0;width:100%;border:0;outline:0;color:#102b50;background:transparent;font:inherit;font-size:16px}
+.directory .find input::placeholder{color:#526781}
+.directory .areas,.directory .places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;list-style:none;padding:0}
+.directory .areas{grid-template-columns:repeat(4,1fr);gap:8px}
+.directory .areas a,.directory .place{border:1px solid #dae4f0;border-radius:12px;display:flex;justify-content:space-between;align-items:center;padding:13px 15px;font-weight:700;letter-spacing:-.04em;line-height:1.5}
+.directory .areas small{color:#225496;font-size:14px;font-weight:500;background:#edf4ff;min-width:26px;text-align:center;border-radius:9px}
+.directory .place{gap:10px;height:100%;font-size:17px}
+.directory .place small{display:block;margin-top:5px;font-weight:400;letter-spacing:-.025em}
+.directory .place i{font-style:normal;color:#235cb0}
+.directory .block{margin:16px 0;background:#f2f6fb;border-radius:12px;padding:15px;font-size:15px;line-height:1.7;color:#314962}
+.directory .block p+p{margin-top:7px}
+.directory [hidden]{display:none!important}
+.directory table{table-layout:fixed;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;letter-spacing:-.045em;font-size:clamp(13px,3.8vw,16px)}
+.directory td,.directory th{padding:13px 3px;border-bottom:1px solid #dce5ef;text-align:center;font-weight:450}
+.directory thead th{background:#edf3fb;color:#163961;font-weight:700}
+.directory td:last-child,.directory th:last-child{text-align:right;font-weight:700;padding-right:7px;width:34%}
+.directory th:first-child{width:27%;text-align:left;padding-left:6px;font-weight:700}
+.directory td em{display:block;color:#824902;font-size:13px;font-style:normal}
+.directory .note{margin:14px 0;font-size:14px;color:#485e77}
+.directory .back{font-size:16px;color:#164e91;font-weight:700;margin:8px 0}
+@media(max-width:680px){.directory .areas{grid-template-columns:repeat(2,1fr)}.directory .areas a{padding:12px}.directory .areas{gap:7px}}
+@media(max-width:345px){.directory td:last-child,.directory th:last-child{padding-right:2px}.directory .areas a{font-size:15px}}
+
+.region-pair a{min-width:0;text-align:center;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:369px){.region-pair{gap:4px}.region-pair a,.sc-page .region-pair a,.seroeum .region-pair a{font-size:13px;letter-spacing:-.06em;padding:7px 1px}}
+.directory .rates{margin:15px 0 0;padding:0;list-style:none}
+.rates li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5px 12px;padding:14px 2px;border-top:1px solid #dce5ef}
+.rates small{display:block;font-size:14px}
+.rates b{font-size:16px;white-space:nowrap;text-align:right}
+.rates .terms{grid-column:1/-1}
+.directory .calc-go{display:block;background:#123766;color:#fff;text-align:center;font-weight:650;border-radius:10px;margin:23px 0 12px;padding:14px 9px;line-height:1.55}
+.directory details{border-bottom:1px solid #dce5ef;padding:5px 0}
+.directory summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:650}
+.directory .source-link{text-decoration:underline;color:#174b92;text-underline-offset:3px;display:inline-block;padding:11px 0}
+
+.area-prices{padding:0;list-style:none;line-height:1.6}
+.area-prices li{padding:14px 0;border-top:1px solid #dce5ef}
+.area-prices li>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:7px}
+.area-prices span{background:#edf5f5;border-radius:10px;padding:9px 12px;font-size:14px;color:#235655}
+.area-prices span+span{background:#f1f4fb;color:#2a4670}
+.area-prices b{display:block;font-variant-numeric:tabular-nums;font-size:clamp(15px,4vw,18px)}
+
+.finder-v20 .choose-city{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.finder-v20 .choose-city a{display:flex;align-items:center;padding:17px 16px;border-radius:15px;border:1px solid #d5e1f2;background:#f6f9fe;font-weight:750;line-height:1.45;font-size:19px;color:#132f58}
+.finder-v20 .choose-city a small{margin-left:auto;color:#305d92;font-weight:550}
+.finder-v20 .choose-city i{margin-left:12px;color:#315d99;font-style:normal}
+.finder-v20 .choose-city a:hover,.finder-v20 .choose-city a:focus-visible{background:#e9f1fe;border-color:#7995bc}
+.finder-v20 .search-all{display:inline-flex;min-height:44px;align-items:center;color:#174881;font-size:15px;font-weight:650}
+.finder-v20 #districts h2{margin-top:16px}
+.finder-v20 .also{border-top:1px solid #dce5ef;margin-top:24px}
+.finder-v20 .also h2{margin-top:18px;margin-bottom:4px}
+.finder-v20 .find{background:#fff}
+.finder-v20 .find input{min-height:48px}
+.finder-v20 #clear-find,.finder-v20 #closed-info a{display:inline-block;font:inherit;min-height:44px;text-decoration:underline;color:#14427c;background:transparent;border:0;cursor:pointer;padding:9px 0}
+.finder-v20 .ic-shortcuts li{display:flex;flex-direction:column}
+.finder-v20 .ic-shortcuts .place{flex:1;height:auto}
+.finder-v20 .iro-calc-link{display:block;padding:11px 10px;font-size:15px;color:#184b89}
+.finder-v20 .help-v20{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;margin-top:15px}
+.finder-v20 .help-v20 a{padding:12px 0}
+.finder-v20 .help-v20 button,#consult-modal button,#consult-modal .btn{background:#133760;color:white;cursor:pointer;font:inherit;border:0;border-radius:10px;min-height:44px;padding:9px 16px}
+#consult-modal.modal-back{position:fixed;inset:0;z-index:999;background:#15304b77;display:none;align-items:center;justify-content:center;padding:12px}
+#consult-modal.modal-back.open{display:flex}
+#consult-modal .modal{padding:20px;background:white;border-radius:20px;max-height:88vh;width:min(490px,100%);overflow:auto}
+#consult-modal .modal-head,#consult-modal .wizard-foot{display:flex;align-items:center;justify-content:space-between}
+#consult-modal h2{font-size:20px;line-height:1.45}
+#consult-modal .choice,#consult-modal .btn{display:block;width:100%;margin:6px 0;background:#eef4fc;color:#102b50;text-align:left}
+#consult-modal .choice[aria-pressed=true],#consult-modal .btn.sun{background:#123766;color:white}
+#consult-modal .wizard-foot .btn{width:auto}
+#consult-modal .hide{display:none!important}
+#consult-modal button:disabled{opacity:.5}
+@media(max-width:660px){.finder-v20 .choose-city{grid-template-columns:1fr;gap:10px}.finder-v20 .choose-city a{padding:15px 18px}.finder-v20 .choose-city i{margin-left:18px}}
+.finder-v20 .find svg{margin-right:8px;flex:none}
+@supports (inset:0){.finder-v20 .find svg{margin-right:0}}
+.finder-v20 .choose-city a small,.finder-v20 .areas small{white-space:nowrap}
+.finder-v20 .areas a{column-gap:4px}

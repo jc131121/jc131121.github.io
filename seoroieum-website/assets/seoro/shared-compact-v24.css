@@ -1,0 +1,38 @@
+/* Shared business identity and compact reading. Original text remains in HTML. */
+footer .se-company-info{box-sizing:border-box;display:block;width:100%;max-width:100%;margin:18px auto 0;padding:22px 8px 17px;background:#fff;color:#495762;border:1px solid #e8ebe7;border-radius:12px;text-align:center!important;line-height:1.65;font-size:15px;font-weight:400;word-break:keep-all;overflow-wrap:anywhere}
+footer .se-company-info .se-company-brand{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 12px;font-size:clamp(21px,5.5vw,26px);color:#142d42;line-height:1.35;font-weight:750}
+footer .se-company-info .se-company-brand img{display:block;width:36px;height:auto;max-width:36px;flex:none;object-fit:contain}
+footer .se-company-info .se-company-row{display:block;color:#495762;font:inherit;text-align:center;line-height:1.65;padding:0;margin:4px 0}
+footer .se-company-info .se-company-phone{margin-top:12px}
+footer .se-company-info .se-company-phone a{color:#16466c!important;font-weight:750;text-decoration:underline;white-space:nowrap;display:inline-block;line-height:44px;min-height:44px}
+footer.se-identity-footer{display:block;padding:20px 12px}
+.se-reading .se-title{line-height:1.4;letter-spacing:-.035em}
+@media(max-width:600px){
+ .se-reading p,.se-reading li{font-size:16px;line-height:1.65;margin:.65em 0}
+ .se-reading .se-title{font-size:clamp(21px,5.2vw,25px);line-height:1.38}
+ .se-reading h2:not(.se-title),.se-reading h3{font-size:19px;line-height:1.45;margin:1.15em 0 .45em}
+ .se-reading .se-photo{margin:12px 0}
+ .se-reading .se-table .se-four{display:block;width:100%;min-width:0}
+ .se-reading .se-table .se-four thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap}
+ .se-reading .se-table .se-four tbody{display:block}
+ .se-reading .se-table .se-four tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid #d9e5e2;border-radius:10px;overflow:hidden;margin:0 0 8px;background:white}
+ .se-reading .se-table .se-four th[scope=row]{grid-column:1/-1;display:block;padding:8px 10px;font-size:15px;white-space:normal;border-bottom:1px solid #d9e5e2}
+ .se-reading .se-table .se-four td.se-num{display:block;min-width:0;font-size:clamp(11px,3.3vw,14px);white-space:normal;text-align:center;line-height:1.4;padding:7px 2px;border:0;font-weight:600;word-break:keep-all;overflow-wrap:normal}
+ .se-reading .se-table .se-four td.se-num .se-rate-label{display:block;font-size:12px;font-weight:400;color:#526966;margin-bottom:3px}
+ .se-reading .se-table .se-four td.se-num .se-rate-value{white-space:nowrap}
+ .se-reading .se-table .se-four td.se-num .se-rate-approx{display:inline;font-weight:400;font-size:inherit}
+}
+@media(min-width:601px){.se-reading .se-four .se-rate-label{display:none}}
+@media(max-width:360px){footer .se-company-info{font-size:14px;padding-left:4px;padding-right:4px}}
+
+/* v25: duration label and amount occupy two lines; keep the approximation marker attached. */
+.se-money-unit,.se-rate-money{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+@media(max-width:600px){.se-reading .se-table .se-four td.se-num .se-rate-money{display:block;white-space:nowrap;font-size:clamp(10.5px,3.05vw,14px);line-height:1.4;letter-spacing:-.035em}.se-reading .se-table .se-four td.se-num .se-rate-approx{display:inline;font-size:inherit;white-space:nowrap}.se-reading .se-table .se-four td.se-num .se-rate-value{display:inline;white-space:nowrap}}
+
+/* v26: source-specific date beside the heading, with a separate mobile line. */
+.se-hall-heading{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:12px;row-gap:4px;max-width:100%;min-width:0;margin-bottom:12px}
+.se-hall-heading h1{min-width:0;max-width:100%;margin-bottom:0!important}
+.se-hall-heading .se-hall-date{display:inline-block;width:auto;max-width:100%;box-sizing:border-box;margin:0!important;padding:5px 9px;border-radius:6px;background:#f1f5f3;color:#3e5853!important;font-size:12px!important;line-height:1.5!important;letter-spacing:0;word-break:keep-all;white-space:nowrap;font-weight:500;vertical-align:middle}
+.se-hall-date time{font-weight:650;font-variant-numeric:tabular-nums}
+.se-hall-heading .se-hall-date-unknown{background:#f3f4f5;color:#535c63!important}
+@media(max-width:600px){.se-hall-heading{display:block;margin-bottom:12px}.se-hall-heading .se-hall-date{margin:6px 0 0!important}}

@@ -1,0 +1,42 @@
+
+.seoro-seal{display:inline-flex!important;align-items:center;justify-content:center;vertical-align:middle;width:1.48em;height:1.48em;flex:none;background:#fff;border-radius:50%;overflow:hidden;margin-right:.25em;line-height:1}
+.seoro-seal img{display:block!important;position:static!important;flex:none!important;max-width:none!important;width:126%!important;height:auto!important;object-fit:contain!important;border-radius:0!important;margin:0!important;transform:translate(1%,-4%)}
+body .topbar a.logo::before,body .topbar a.logo::after, .logo .iro-motion-particle{display:none!important;content:none!important}
+body .topbar a.logo{display:inline-flex!important;align-items:center;white-space:nowrap;flex:none}
+body .footer strong .seoro-seal{font-size:18px}
+body img.official-intro{position:static!important;display:block;width:96px!important;height:auto!important;max-width:100%;margin:18px auto 0;border-radius:50%;object-fit:contain}
+@media(max-width:420px){html body .topbar .toprow a.logo{font-size:clamp(15px,4.65vw,19px)!important}html body .topbar .toprow{gap:6px!important;flex-wrap:wrap}html body .topbar .toprow>.btn.small{font-size:12px!important;min-height:42px;padding-inline:7px!important}}
+
+html body .v22-action-dock a.mobile-consult{display:none!important}
+@media(max-width:760px){
+ html body a.v28-consult-float{display:none!important}
+ html body .v22-action-dock a.mobile-consult{display:flex!important;background:#285342!important;color:white!important}
+ html body .v22-action-dock a.mobile-consult span{color:inherit!important}
+ html body .v22-action-dock a{flex:1 1 0!important;min-width:0!important}
+ html{scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+
+/* Company archive pages: preserve navigation and measurements. */
+:root{--ivory:#f7faff;--sun:#d6e7ff;--ink:#132d50;--sub:#475c76;--line:#dae3f1;--v22-yellow:#daeaff;--v22-ink:#142f54}
+body .topbar,body .mobile-menu,body .topbar .menu-toggle{background:#fff!important;color:#102b50}
+body :is(.topbar,.footer,main) :is(h1,h2,h3,.logo,.flat-price,.offer-prices strong){color:#123461}
+body :is(main,header) .btn:not(.dark):not(.outline){background:#dcecff;color:#102b50}
+body nav[aria-label="비공개 검토"]{background:#e7effb!important;color:#1b477e}
+body .iro-calc{--y:#d5e8ff;--paper:#f6f9ff;--ink:#112d51;--border:#dbe4f1}
+body .iro-calc .iro-label{color:#285391}
+body .iro-calc button[aria-pressed=true]{background:#e3efff!important;border-color:#2659a1!important;color:#123461}
+body .v22-action-dock a{background:#eef4ff!important;color:#1c416d!important}
+body .v22-action-dock a:nth-child(2){background:#d3e5ff!important;color:#102b50!important}
+body :is(.offer-prices,.iro-result){background:#edf4ff;color:#142f55}
+/* Regional navigation */
+body .topbar .desktop-nav{flex-wrap:wrap;column-gap:14px;row-gap:2px;font-size:15px}
+@media(max-width:1250px){body .topbar .desktop-nav{display:none!important}body .topbar .menu-toggle{display:block!important;margin-left:auto}body .mobile-menu:not([hidden]){display:grid!important;max-height:70vh;overflow:auto}}
+/* Company imprint */
+.site-identity{display:block;box-sizing:border-box;text-align:center;max-width:100%;padding:27px 8px 32px;margin:20px auto 0;border-top:1px solid #dce4ed;color:#42556c;background:#fff;font:normal 14px/1.75 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere;white-space:normal}
+.site-identity .business-name{display:flex;justify-content:center;align-items:center;gap:6px;font-size:21px;line-height:1.4;font-weight:800;color:#102b50;margin:0 0 13px}
+.site-identity .business-name img{display:block;width:33px;height:33px;margin:0;object-fit:contain;border:0;border-radius:50%}
+.site-identity .business-data{margin:0;padding:0;font:inherit;color:inherit}
+.site-identity .business-data>span{display:block;margin:2px 0}
+.site-identity .business-data a{display:inline-block;min-height:44px;padding:0 4px;line-height:44px;color:#174b92;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.site-identity .street{display:inline-block}
+@media(max-width:540px){.site-identity .street{display:block}}

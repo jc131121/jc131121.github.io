@@ -1,0 +1,36 @@
+.sc-page {
+  margin:0; background:#faf9f5; color:#233e35;
+  font:100%/1.7 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  word-break:keep-all; overflow-wrap:anywhere;
+}
+.sc-page header,.sc-page main {width:min(980px,90%);margin:auto}
+.sc-page header {display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:14px 0;border-bottom:1px solid #dcded5}
+.sc-page header a {color:#28594a;text-decoration:none;padding:10px 0;font-size:.95rem;font-weight:600}
+.sc-page header a:hover {text-decoration:underline}
+.sc-page main {padding:clamp(30px,6vw,68px) 0 72px}
+.sc-page h1 {margin:0;font-size:clamp(1.7rem,5vw,2.55rem);line-height:1.35;letter-spacing:-.04em}
+.sc-page main>p {color:#56645c;margin:12px 0 28px;text-wrap:pretty}
+.sc-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;text-align:left}
+.sc-grid .sc-card {display:block;min-width:0;overflow:hidden;background:#fff;border:1px solid #e3e5db;border-radius:20px;text-decoration:none;color:#253e35;box-shadow:0 5px 16px #233e3509;word-break:keep-all;overflow-wrap:anywhere;white-space:normal;font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.sc-grid .sc-card:hover {border-color:#779884;box-shadow:0 6px 18px #233e3518}
+.sc-grid .sc-card:focus-visible,.sc-retry:focus-visible {outline:3px solid #216349;outline-offset:3px}
+.sc-media {position:relative;background:#ecece4;aspect-ratio:2/1}
+.sc-grid .sc-photo {display:block;position:absolute;width:100%;height:100%;inset:0;object-fit:cover;border-radius:0;margin:0}
+.sc-caption {position:absolute;bottom:10px;right:12px;background:#182e28bf;color:white;font-size:12px;line-height:1.6;border-radius:8px;padding:2px 8px}
+.sc-copy {padding:clamp(17px,3vw,25px);display:grid;gap:7px;line-height:1.6}
+.sc-number {font-size:.84rem;color:#36634e;font-weight:700}
+.sc-title {font-size:1.22rem;letter-spacing:-.025em;line-height:1.45}
+.sc-summary {font-size:1rem;color:#52605a;text-wrap:pretty}
+.sc-notice {margin:0 0 16px;color:#5d5346}
+.sc-retry {font:inherit;color:#28594a;background:#fff;border:1px solid #b3c6ba;border-radius:12px;padding:9px 15px;cursor:pointer}
+@media(max-width:680px){.sc-grid{grid-template-columns:minmax(0,1fr);gap:18px}}
+.sc-page main.reading{max-width:680px;padding:20px 0 64px}
+.reading .back{color:#426951;text-underline-offset:4px;display:inline-block;padding:10px 0 22px}
+.reading h2{font-size:1.32rem;margin:1.6em 0 .5em;line-height:1.45;letter-spacing:-.04em}
+.sc-page .reading p{font-size:1.08rem;line-height:1.85;color:#31483e}
+.sc-page .reading .lead{margin:20px 0 26px;padding-left:16px;border-left:3px solid #ad855a}
+.reading img{width:100%;aspect-ratio:2.5;object-fit:cover;border-radius:18px}
+.reading .go{display:inline-block;margin:20px 0;background:#245945;color:white;text-decoration:none;padding:12px 20px;border-radius:12px}
+.reading small{display:block;color:#57685e}
+
+@supports not (aspect-ratio: 2 / 1){.sc-grid .sc-media{height:0;padding-top:50%}.sc-grid .sc-photo{top:0;left:0}}
