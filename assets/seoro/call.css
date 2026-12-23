@@ -1,0 +1,103 @@
+/* Global compact fixed consultation / product navigation, Oct 2026 */
+.se-sticky-cta,.se-sticky-cta *{box-sizing:border-box}
+.se-sticky-cta{position:fixed;z-index:999;right:18px;bottom:18px;width:min(310px,calc(100vw - 32px));padding:18px;border-radius:20px;background:#294b40;color:#fff;box-shadow:0 12px 38px rgba(17,40,31,.22);font-family:"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.45}
+.se-sticky-cta[hidden]{display:none!important}
+.se-sticky-cta .se-cta-title{display:block;font-size:17px;font-weight:850;padding-right:26px;letter-spacing:-.04em}
+.se-sticky-cta .se-cta-sub{font-size:12px;color:#e3eedc;margin:7px 0 12px}
+.se-sticky-cta .se-cta-actions{display:grid;grid-template-columns:1fr;gap:8px}
+.se-sticky-cta .se-cta-link{display:flex;align-items:center;justify-content:center;gap:7px;min-height:45px;border-radius:12px;background:#fff;color:#326b55!important;font-size:14px;font-weight:850;text-decoration:none!important;padding:10px 12px}
+.se-sticky-cta .se-cta-link.product{background:#e3eedc;color:#294b40!important}
+.se-sticky-cta .se-cta-close{position:absolute;top:9px;right:9px;width:36px;height:36px;border:0;background:transparent;color:#fff;font-size:23px;cursor:pointer;line-height:1;border-radius:50%}
+.se-sticky-cta .se-cta-close:focus-visible,.se-sticky-cta a:focus-visible{outline:3px solid #ffdf96;outline-offset:2px}
+.se-sticky-cta .se-cta-note{font-size:10px;text-align:center;color:#d6e4d4;margin-top:9px}
+.se-sticky-reopen{position:fixed;z-index:999;right:18px;bottom:18px;background:#326b55;color:#fff;border:0;border-radius:999px;box-shadow:0 6px 22px rgba(17,40,31,.24);padding:12px 16px;font-size:13px;font-weight:800;cursor:pointer}
+.se-sticky-reopen[hidden]{display:none!important}
+@media(max-width:767px){.se-sticky-cta{left:0;right:0;bottom:0;width:100%;border-radius:18px 18px 0 0;padding:9px 12px max(10px,env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(17,40,31,.15)}.se-sticky-cta .se-cta-title,.se-sticky-cta .se-cta-sub,.se-sticky-cta .se-cta-note{display:none}.se-sticky-cta .se-cta-actions{grid-template-columns:1fr 1fr;gap:8px;padding-right:27px}.se-sticky-cta .se-cta-link{font-size:12px;min-height:47px;padding:7px 4px;white-space:normal;text-align:center}.se-sticky-cta .se-cta-close{top:11px;right:2px;width:32px;height:40px}.se-sticky-reopen{bottom:max(14px,env(safe-area-inset-bottom));right:12px}.mobile-bottom,.mobile-cta{display:none!important}body{padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}}
+@media(max-width:370px){.se-sticky-cta .se-cta-link{font-size:11px}}
+
+/* Accessible expandable long-form FAQ answers */
+.se-faq-details{width:100%;color:#294b40}.se-faq-details summary{list-style:none;cursor:pointer;font-weight:800;padding:12px 30px 12px 0;position:relative;min-height:44px;display:flex;align-items:center}.se-faq-details summary::-webkit-details-marker{display:none}.se-faq-details summary:after{content:"+";position:absolute;right:3px;top:50%;transform:translateY(-50%);font-size:21px;color:#326b55}.se-faq-details[open] summary:after{content:"−"}.se-faq-details[open] summary{margin-bottom:9px;border-bottom:1px solid #e3e9df}.se-faq-details summary:focus-visible{outline:3px solid #326b55;outline-offset:2px}
+
+/* v2: matching the existing right-side consultation card shown on the procedure page */
+@media(min-width:768px){
+.se-sticky-cta{top:50%;bottom:auto;right:clamp(14px,2vw,30px);transform:translateY(-50%);width:235px;padding:19px 15px 16px;background:#f8f9f2;color:#294b40;border:1px solid #cbdccc;box-shadow:0 12px 38px rgba(41,75,64,.14);text-align:center}
+.se-sticky-cta .se-cta-title{font-size:17px;padding:0;line-height:1.45;color:#294b40}
+.se-sticky-cta .se-cta-sub{font-size:12px;line-height:1.8;color:#526b5e;margin:10px 0 15px;text-align:center;word-break:keep-all;overflow-wrap:break-word}
+.se-sticky-cta .se-cta-actions{gap:9px}
+.se-sticky-cta .se-cta-link{background:#507d70;color:#fff!important;border-radius:12px;min-height:51px;line-height:1.5}
+.se-sticky-cta .se-cta-link.product{background:#e3eedc;color:#294b40!important;border:1px solid #bfd4bf}
+.se-sticky-cta .se-cta-close{color:#607669}
+.se-sticky-cta .se-cta-note{color:#607669;line-height:1.5}
+.se-sticky-reopen{top:50%;bottom:auto;transform:translateY(-50%)}
+}
+@media(min-width:768px) and (max-width:1120px){.se-sticky-cta{width:205px;right:9px;padding:16px 11px}.se-sticky-cta .se-cta-title{font-size:15px}}
+/* Suppress obsolete fixed widgets so every page has one consistent CTA. */
+.quick-contact,.quick-reopen,.mobile-call-tab,.floating-contact,.floating-cta{display:none!important}
+@media(max-width:767px){.se-sticky-cta{background:#294b40;color:#fff}.se-sticky-cta .se-cta-actions{grid-template-columns:1fr 1fr}}
+
+/* Hide legacy quick contact overlays on Q&A and comparison pages */
+aside.quick#quick,button.reopen#reopen{display:none!important}
+
+/* Quiet inline progressive disclosure, accessible on touch and desktop */
+.se-more-details{display:block;margin-top:7px;font-size:inherit;line-height:inherit;color:inherit}.se-more-details summary{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid #cadfcd;border-radius:10px;background:#f0f6ee;color:#326b55;cursor:pointer;font-size:13px;font-weight:800;list-style:none}.se-more-details summary::-webkit-details-marker{display:none}.se-more-details summary:after{content:" ＋";font-weight:900}.se-more-details[open] summary:after{content:" −"}.se-more-details>span{display:block;padding:9px 2px 4px;color:inherit}.se-more-details summary:focus-visible{outline:3px solid #326b55;outline-offset:2px}
+
+/* Third action: cost calculator. Two primary actions + full-width calculator on mobile. */
+.se-sticky-cta .se-cta-link.calculator{background:#f4e8cf;color:#294b40!important;border:1px solid #e1d1b3}
+@media(max-width:767px){
+.se-sticky-cta .se-cta-actions{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px;padding-right:27px}
+.se-sticky-cta .se-cta-link.calculator{grid-column:1/-1;min-height:41px;font-size:13px}
+.se-sticky-cta .se-cta-link{min-height:44px}
+body{padding-bottom:calc(119px + env(safe-area-inset-bottom))!important}
+}
+
+/* Subtle, mobile-first product highlight; does not obscure essential information. */
+.se-product-promo{box-sizing:border-box;max-width:1100px;margin:30px auto;padding:0 16px;font-family:inherit;color:#294b40}
+.se-product-promo *{box-sizing:border-box}
+.se-product-promo-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(125deg,#e3eedc,#faf7ec);border:1px solid #d5e2d0;border-radius:24px;padding:28px 32px}
+.se-product-promo .se-promo-eyebrow{font-size:12px;color:#507d70;font-weight:850}
+.se-product-promo h2{font-size:clamp(21px,2.5vw,29px);line-height:1.4;margin:8px 0;color:#294b40}
+.se-product-promo h2 strong{color:#326b55}
+.se-product-promo p{font-size:14px;margin:0 0 8px;color:#385e4e}
+.se-product-promo small{font-size:11px;color:#60766c;line-height:1.65;display:block}
+.se-product-promo a{flex:none;background:#326b55;color:white!important;text-decoration:none!important;border-radius:12px;padding:15px 20px;font-weight:800;text-align:center}
+@media(max-width:767px){.se-product-promo{margin:22px auto;padding:0 15px}.se-product-promo-inner{display:block;padding:22px 19px;border-radius:19px}.se-product-promo a{display:block;margin-top:17px;padding:14px 10px}.se-product-promo h2{font-size:22px}}
+
+/* Mobile touch and spacing refinement: shared across pages */
+@media(max-width:767px){
+.se-sticky-cta{padding:10px 12px max(12px,env(safe-area-inset-bottom));border-radius:16px 16px 0 0}
+.se-sticky-cta .se-cta-actions{gap:8px;padding-right:30px}
+.se-sticky-cta .se-cta-link{min-height:48px;padding:9px 6px;font-size:13px;line-height:1.35;word-break:keep-all}
+.se-sticky-cta .se-cta-link.calculator{min-height:44px;font-size:13px}
+.se-sticky-cta .se-cta-close{width:34px;height:44px;right:0;top:9px}
+.se-product-promo{margin:20px auto;padding:0 16px}
+.se-product-promo-inner{padding:19px 17px;border-radius:16px}
+.se-product-promo h2{font-size:20px;line-height:1.4;margin:7px 0}
+.se-product-promo p{font-size:13px;line-height:1.55}
+.se-product-promo a{min-height:46px;display:flex;align-items:center;justify-content:center;margin-top:13px;padding:10px 12px}
+body{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
+}
+@media(max-width:370px){.se-sticky-cta .se-cta-link{font-size:12px}}
+
+/* Clearly identified Seoroieum booking consultation on funeral hall pages */
+a[aria-label^="서로이음상조를 통한 장례식장 예약 상담"]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;border-radius:10px;background:#326b55;color:#fff!important;text-decoration:none!important;font-weight:800;line-height:1.35;word-break:keep-all;text-align:center}
+a[aria-label^="서로이음상조를 통한 장례식장 예약 상담"]:focus-visible{outline:3px solid #b88955;outline-offset:3px}
+@media(max-width:767px){.se-sticky-cta .se-cta-actions{grid-template-columns:1fr;padding-right:30px}.se-sticky-cta .se-cta-link.calculator{grid-column:auto}.se-sticky-cta .se-cta-link{min-height:45px}.se-sticky-cta .se-cta-link.product{font-size:14px}body{padding-bottom:calc(119px + env(safe-area-inset-bottom))!important}}
+
+/* Three clear actions on mobile: consultation, service package, calculator */
+@media(max-width:767px){.se-sticky-cta .se-cta-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding-right:30px}.se-sticky-cta .se-cta-link{min-height:44px;font-size:12px;padding:8px 5px;line-height:1.35}.se-sticky-cta .se-cta-link.calculator{grid-column:1 / -1;min-height:42px}.se-sticky-cta .se-cta-close{right:1px;top:8px}.se-sticky-cta{padding-top:9px;padding-bottom:max(10px,env(safe-area-inset-bottom))}body{padding-bottom:calc(119px + env(safe-area-inset-bottom))!important}}
+
+/* Final approved 2 by 2 consultation layout on desktop and mobile */
+.se-sticky-cta{background:#f8faf5;color:#294b40;border:1px solid #d0dfcf;padding:17px 14px}
+.se-sticky-cta .se-cta-title{font-size:15px;text-align:center;padding-right:22px;margin-bottom:12px}
+.se-sticky-cta .se-cta-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-right:0}
+.se-sticky-cta .se-cta-link{min-height:50px;padding:9px 6px;font-size:12px;line-height:1.35;text-align:center;word-break:keep-all;border:1px solid #cbdcca}
+.se-sticky-cta .se-cta-link.call{background:#326b55;color:#fff!important;border-color:#326b55}
+.se-sticky-cta .se-cta-link.product{background:#e4efe1;color:#294b40!important}
+.se-sticky-cta .se-cta-link.calculator{background:#f7e9d0;color:#294b40!important;grid-column:auto}
+.se-sticky-cta .se-cta-close{color:#294b40;top:4px;right:4px;width:32px;height:32px}
+.se-sticky-cta .se-cta-sub,.se-sticky-cta .se-cta-note{display:none!important}
+@media(max-width:767px){.se-sticky-cta{padding:10px 12px max(10px,env(safe-area-inset-bottom));border-radius:16px 16px 0 0}.se-sticky-cta .se-cta-title{display:block;font-size:13px;text-align:left;margin:0 32px 8px 2px}.se-sticky-cta .se-cta-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding-right:0}.se-sticky-cta .se-cta-link,.se-sticky-cta .se-cta-link.product{min-height:45px;font-size:12px;padding:8px 5px}.se-sticky-cta .se-cta-link.calculator{grid-column:auto}.se-sticky-cta .se-cta-close{top:2px;right:6px}body{padding-bottom:calc(153px + env(safe-area-inset-bottom))!important}}
+
+/* Center the consultation widget heading on all screen sizes */
+.se-sticky-cta .se-cta-title{display:block!important;text-align:center!important;padding-left:22px!important;padding-right:22px!important;margin-left:auto!important;margin-right:auto!important}
+@media(max-width:767px){.se-sticky-cta .se-cta-title{text-align:center!important;margin:0 auto 8px!important}}

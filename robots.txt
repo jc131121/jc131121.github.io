@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://인천장례비용.kr/sitemap.xml
+Sitemap: https://xn--9n2b23ih4huxapgj6y.kr/sitemap.xml
