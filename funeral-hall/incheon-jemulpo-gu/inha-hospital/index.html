@@ -769,6 +769,22 @@ footer a { color: #fff; }
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -839,7 +855,7 @@ footer a { color: #fff; }
 
 <main class="wrap main">
 
-  <time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time><img
+  <time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time><img
     class="hero-image"
     src="/images/inha-hospital.png"
     alt="인천 제물포구 인하대병원장례식장 외관"
@@ -900,107 +916,50 @@ footer a { color: #fff; }
   <section class="section" id="rooms">
     <h2>빈소별 평수와 1일 사용료</h2>
 
-    <p class="section-intro">
-      기존 e하늘 장사정보 자료의 ㎡ 면적을
-      <strong>평수로 환산</strong>했습니다.
-      이해하기 쉽도록 약 ○평을 크게 표시하고,
-      원래 ㎡ 면적은 함께 표기했습니다.
-    </p>
-
-    <div class="room-grid">
-
-      <div class="room-card">
-        <span class="room-name">1호실</span>
-        <strong class="room-pyeong">약 130평형</strong>
-        <strong class="room-price">1,759,200원</strong>
-        <span class="room-unit">1일(24시간) · 원자료 429.75㎡</span>
-      </div>
-
-      <div class="room-card">
-        <span class="room-name">2호실 · 3호실 / 각 호실</span>
-        <strong class="room-pyeong">약 58평형</strong>
-        <strong class="room-price">715,200원</strong>
-        <span class="room-unit">각 1일(24시간) · 원자료 각 191.74㎡</span>
-      </div>
-
-      <div class="room-card">
-        <span class="room-name">5호실</span>
-        <strong class="room-pyeong">약 46평형</strong>
-        <strong class="room-price">600,000원</strong>
-        <span class="room-unit">1일(24시간) · 원자료 152.07㎡</span>
-      </div>
-
-      <div class="room-card">
-        <span class="room-name">6호실</span>
-        <strong class="room-pyeong">약 42평형</strong>
-        <strong class="room-price">578,400원</strong>
-        <span class="room-unit">1일(24시간) · 원자료 138.84㎡</span>
-      </div>
-
-      <div class="room-card">
-        <span class="room-name">7호실 · 8호실 / 각 호실</span>
-        <strong class="room-pyeong">약 36평형</strong>
-        <strong class="room-price">460,800원</strong>
-        <span class="room-unit">각 1일(24시간) · 원자료 각 119.01㎡</span>
-      </div>
-
-      <div class="room-card">
-        <span class="room-name">9호실</span>
-        <strong class="room-pyeong">약 17평형</strong>
-        <strong class="room-price">278,400원</strong>
-        <span class="room-unit">1일(24시간) · 원자료 56.20㎡</span>
-      </div>
-
-    </div>
-
-    <h3>빈소별 시간당 사용료</h3>
-
-    <div class="table-scroll">
+    <p>면적은 e하늘 자료의 ㎡와 평으로 환산한 값을 함께 표시했습니다.</p><div class="table-scroll">
       <table>
         <thead>
           <tr>
-            <th>빈소</th>
-            <th>평수</th>
-            <th>시간당</th>
-            <th>1일 사용료</th>
-          </tr>
+            <th scope="col">빈소</th>
+            <th scope="col">평수</th>
+            <th scope="col" class="fee-head">시간당</th><th scope="col" class="fee-head">1일(24시간)</th></tr>
         </thead>
         <tbody>
           <tr>
             <td>1호실</td>
-            <td class="pyeong-cell">약 130평형</td>
-            <td>73,300원</td>
-            <td class="price">1,759,200원</td>
+            <td class="pyeong-cell">약 130평형<small>429.75㎡</small></td>
+            <td class="fee">73,300원</td>
+            <td class="price fee">1,759,200원</td>
           </tr>
           <tr>
             <td>2·3호실</td>
-            <td class="pyeong-cell">각 약 58평형</td>
-            <td>각 29,800원</td>
-            <td class="price">각 715,200원</td>
+            <td class="pyeong-cell">각 약 58평형<small>191.74㎡</small></td>
+            <td class="fee">각 29,800원</td>
+            <td class="price fee">각 715,200원</td>
           </tr>
           <tr>
             <td>5호실</td>
-            <td class="pyeong-cell">약 46평형</td>
-            <td>25,000원</td>
-            <td class="price">600,000원</td>
+            <td class="pyeong-cell">약 46평형<small>152.07㎡</small></td>
+            <td class="fee">25,000원</td>
+            <td class="price fee">600,000원</td>
           </tr>
           <tr>
             <td>6호실</td>
-            <td class="pyeong-cell">약 42평형</td>
-            <td>24,100원</td>
-            <td class="price">578,400원</td>
+            <td class="pyeong-cell">약 42평형<small>138.84㎡</small></td>
+            <td class="fee">24,100원</td>
+            <td class="price fee">578,400원</td>
           </tr>
           <tr>
             <td>7·8호실</td>
-            <td class="pyeong-cell">각 약 36평형</td>
-            <td>각 19,200원</td>
-            <td class="price">각 460,800원</td>
+            <td class="pyeong-cell">각 약 36평형<small>119.01㎡</small></td>
+            <td class="fee">각 19,200원</td>
+            <td class="price fee">각 460,800원</td>
           </tr>
           <tr>
             <td>9호실</td>
-            <td class="pyeong-cell">약 17평형</td>
-            <td>11,600원</td>
-            <td class="price">278,400원</td>
+            <td class="pyeong-cell">약 17평형<small>56.20㎡</small></td>
+            <td class="fee">11,600원</td>
+            <td class="price fee">278,400원</td>
           </tr>
         </tbody>
       </table>

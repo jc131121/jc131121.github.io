@@ -193,6 +193,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
 <div class="top-contact">
@@ -245,7 +261,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
 </section>
 
 <main class="wrap">
- <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-michuhol-gu/">← 미추홀구 장례식장 비교로 돌아가기</a><time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time></div><div class="hero-image">
+ <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-michuhol-gu/">← 미추홀구 장례식장 비교로 돌아가기</a><time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time></div><div class="hero-image">
   <img src="/images/seong-incheon.png" alt="인천 미추홀구 성인천장례식장" onerror="this.style.display='none';">
  </div>
 
@@ -284,44 +300,19 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
  <section class="section" id="rooms">
   <h2>성인천장례식장 빈소별 24시간 사용료</h2>
   <p>성인천장례식장은 시설자료상 빈소가 총 9실입니다. 다만 제공된 요금표에서는 <strong>6개 항목의 24시간 사용료</strong>만 확인되며 실제 호실번호는 확인되지 않았습니다.</p>
-  <div class="room-grid">
-   <div class="room-card">
-    <span>130평형</span><h3>130평형 요금 항목</h3>
-    <strong>1,440,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-   <div class="room-card">
-    <span>100평형</span><h3>100평형 요금 항목</h3>
-    <strong>1,080,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-   <div class="room-card">
-    <span>80평형</span><h3>80평형 항목 ①</h3>
-    <strong>888,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-   <div class="room-card">
-    <span>80평형</span><h3>80평형 항목 ②</h3>
-    <strong>888,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-   <div class="room-card">
-    <span>60평형</span><h3>60평형 항목 ①</h3>
-    <strong>720,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-   <div class="room-card">
-    <span>60평형</span><h3>60평형 항목 ②</h3>
-    <strong>672,000원</strong><small>24시간 사용료 · 호실번호 미확인</small>
-   </div>
-  </div>
+  
 
-  <h3>성인천장례식장 빈소 요금표</h3>
+  
   <div class="table-wrap">
    <table>
-    <thead><tr><th>요금 항목</th><th>평형</th><th>사용 기준</th><th>빈소 사용료</th></tr></thead>
+    <thead><tr><th scope="col">요금 항목</th><th scope="col">평형</th><th scope="col" class="fee-head">24시간 사용료</th></tr></thead>
     <tbody>
-     <tr><td>130평형 항목</td><td>130평형</td><td>24시간</td><td class="price">1,440,000원</td></tr>
-     <tr><td>100평형 항목</td><td>100평형</td><td>24시간</td><td class="price">1,080,000원</td></tr>
-     <tr><td>80평형 항목 ①</td><td>80평형</td><td>24시간</td><td class="price">888,000원</td></tr>
-     <tr><td>80평형 항목 ②</td><td>80평형</td><td>24시간</td><td class="price">888,000원</td></tr>
-     <tr><td>60평형 항목 ①</td><td>60평형</td><td>24시간</td><td class="price">720,000원</td></tr>
-     <tr><td>60평형 항목 ②</td><td>60평형</td><td>24시간</td><td class="price">672,000원</td></tr>
+     <tr><td>130평형 항목</td><td>130평형</td><td class="price fee">1,440,000원</td></tr>
+     <tr><td>100평형 항목</td><td>100평형</td><td class="price fee">1,080,000원</td></tr>
+     <tr><td>80평형 항목 ①</td><td>80평형</td><td class="price fee">888,000원</td></tr>
+     <tr><td>80평형 항목 ②</td><td>80평형</td><td class="price fee">888,000원</td></tr>
+     <tr><td>60평형 항목 ①</td><td>60평형</td><td class="price fee">720,000원</td></tr>
+     <tr><td>60평형 항목 ②</td><td>60평형</td><td class="price fee">672,000원</td></tr>
     </tbody>
    </table>
   </div>

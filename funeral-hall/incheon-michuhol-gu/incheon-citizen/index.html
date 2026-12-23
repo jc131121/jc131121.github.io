@@ -804,6 +804,22 @@ button:focus-visible {
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -885,7 +901,7 @@ button:focus-visible {
 
   <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-michuhol-gu/">
     ← 미추홀구 장례식장 비교로 돌아가기
-  </a><time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time></div><div class="hero-image">
+  </a><time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time></div><div class="hero-image">
     <img
       src="/images/incheon-citizen.png"
       alt="인천 미추홀구 시민장례식장 외관"
@@ -1002,103 +1018,52 @@ button:focus-visible {
       계산했습니다.
     </p>
 
-    <div class="room-grid">
+    
 
-      <div class="room-card">
-        <span>시간당 85,000원</span>
-        <h3>특대실</h3>
-        <strong>2,040,000원</strong>
-        <small>85,000원 × 24시간</small>
-      </div>
-
-      <div class="room-card">
-        <span>시간당 60,000원</span>
-        <h3>VIP실</h3>
-        <strong>1,440,000원</strong>
-        <small>60,000원 × 24시간</small>
-      </div>
-
-      <div class="room-card">
-        <span>시간당 50,000원</span>
-        <h3>특2호실</h3>
-        <strong>1,200,000원</strong>
-        <small>50,000원 × 24시간</small>
-      </div>
-
-      <div class="room-card">
-        <span>시간당 40,000원</span>
-        <h3>4호실</h3>
-        <strong>960,000원</strong>
-        <small>40,000원 × 24시간</small>
-      </div>
-
-      <div class="room-card">
-        <span>시간당 35,000원</span>
-        <h3>3호실</h3>
-        <strong>840,000원</strong>
-        <small>35,000원 × 24시간</small>
-      </div>
-
-    </div>
-
-    <h3>빈소 사용료 전체 비교표</h3>
+    
 
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th>빈소명</th>
-            <th>시간당 요금</th>
-            <th>24시간 사용료</th>
+            <th scope="col">빈소명</th>
+            <th scope="col" class="fee-head">시간당 요금</th>
+            <th scope="col" class="fee-head">24시간 사용료</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>특대실</td>
-            <td>85,000원</td>
-            <td class="price">2,040,000원</td>
+            <td class="fee">85,000원</td>
+            <td class="price fee">2,040,000원</td>
           </tr>
           <tr>
             <td>VIP실</td>
-            <td>60,000원</td>
-            <td class="price">1,440,000원</td>
+            <td class="fee">60,000원</td>
+            <td class="price fee">1,440,000원</td>
           </tr>
           <tr>
             <td>특2호실</td>
-            <td>50,000원</td>
-            <td class="price">1,200,000원</td>
+            <td class="fee">50,000원</td>
+            <td class="price fee">1,200,000원</td>
           </tr>
           <tr>
             <td>4호실</td>
-            <td>40,000원</td>
-            <td class="price">960,000원</td>
+            <td class="fee">40,000원</td>
+            <td class="price fee">960,000원</td>
           </tr>
           <tr>
             <td>3호실</td>
-            <td>35,000원</td>
-            <td class="price">840,000원</td>
+            <td class="fee">35,000원</td>
+            <td class="price fee">840,000원</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="notice">
-      <strong>확인된 빈소 사용료</strong>
-      <p>
-        제공된 요금표에 기재된 빈소 5개의
-        24시간 사용료는
-        <strong>840,000원~2,040,000원</strong>입니다.
-      </p>
-      <p>
-        빈소 평형은 제공자료에 없으므로
-        임의로 기재하지 않았습니다.
-        실제 사용시간에 따른 정산방법과
-        현재 이용 가능한 빈소는
-        장례식장에 확인해야 합니다.
-      </p>
-    </div>
+    
 
-  </section>
+  <p>평형과 이용 가능한 호실, 실제 사용시간에 따른 정산 방법은 장례식장에 확인해 주세요.</p></section>
 
   <section class="section" id="facilities">
 

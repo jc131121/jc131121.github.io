@@ -550,6 +550,22 @@ footer {
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -609,7 +625,7 @@ footer {
 </section>
 
 <div class="hero-image">
-  <time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time><img
+  <time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time><img
     src="/images/serim-hospital.png"
     alt="인천 부평세림병원장례식장 안내 사진"
     width="1180"
@@ -713,103 +729,66 @@ footer {
             <th scope="col">분향실</th>
             <th scope="col">평형</th>
             <th scope="col">위치</th>
-            <th scope="col">사용 기준</th>
-            <th scope="col">사용료</th>
-          </tr>
+            
+            <th scope="col" class="fee-head">시간당 사용료</th></tr>
         </thead>
         <tbody>
           <tr>
             <td><strong>2호 분향실</strong></td>
             <td>30평형</td>
             <td>1층</td>
-            <td>1시간</td>
-            <td class="price">20,000원</td>
+            
+            <td class="price fee">20,000원</td>
           </tr>
           <tr>
             <td><strong>3호 분향실</strong></td>
             <td>35평형</td>
             <td>1층</td>
-            <td>1시간</td>
-            <td class="price">22,000원</td>
+            
+            <td class="price fee">22,000원</td>
           </tr>
           <tr>
             <td><strong>7호 분향실</strong></td>
             <td>40평형</td>
             <td>2층</td>
-            <td>1시간</td>
-            <td class="price">22,000원</td>
+            
+            <td class="price fee">22,000원</td>
           </tr>
           <tr>
             <td><strong>8호 분향실</strong></td>
             <td>40평형</td>
             <td>2층</td>
-            <td>1시간</td>
-            <td class="price">22,000원</td>
+            
+            <td class="price fee">22,000원</td>
           </tr>
           <tr>
             <td><strong>1호 분향실</strong></td>
             <td>50평형</td>
             <td>1층</td>
-            <td>1시간</td>
-            <td class="price">25,000원</td>
+            
+            <td class="price fee">25,000원</td>
           </tr>
           <tr>
             <td><strong>6호 분향실</strong></td>
             <td>60평형</td>
             <td>2층</td>
-            <td>1시간</td>
-            <td class="price">30,000원</td>
+            
+            <td class="price fee">30,000원</td>
           </tr>
           <tr>
             <td><strong>5호 분향실</strong></td>
             <td>80평형</td>
             <td>2층</td>
-            <td>1시간</td>
-            <td class="price">40,000원</td>
+            
+            <td class="price fee">40,000원</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <h3>분향실 규모별 요금 확인</h3>
+    
 
-    <div class="fact-cards">
-      <article class="fact-card">
-        <h3>30평형 · 2호 분향실</h3>
-        <strong>시간당 20,000원</strong>
-        <p>1층</p>
-      </article>
-
-      <article class="fact-card">
-        <h3>35평형 · 3호 분향실</h3>
-        <strong>시간당 22,000원</strong>
-        <p>1층</p>
-      </article>
-
-      <article class="fact-card">
-        <h3>40평형 · 7호·8호 분향실</h3>
-        <strong>시간당 22,000원</strong>
-        <p>2층</p>
-      </article>
-
-      <article class="fact-card">
-        <h3>50평형 · 1호 분향실</h3>
-        <strong>시간당 25,000원</strong>
-        <p>1층</p>
-      </article>
-
-      <article class="fact-card">
-        <h3>60평형 · 6호 분향실</h3>
-        <strong>시간당 30,000원</strong>
-        <p>2층</p>
-      </article>
-
-      <article class="fact-card">
-        <h3>80평형 · 5호 분향실</h3>
-        <strong>시간당 40,000원</strong>
-        <p>2층</p>
-      </article>
-    </div>
+    
 
     <div class="highlight">
       <strong>중요: 위 요금은 24시간 요금이 아니라 1시간 요금입니다.</strong>

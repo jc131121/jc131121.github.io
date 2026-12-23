@@ -180,6 +180,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 31개 장례식장 비용 계산하기 →</a></div>
@@ -234,7 +250,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
 </section>
 
 <main class="wrap">
- <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-namdong-gu/">← 남동구 장례식장 비교로 돌아가기</a><time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time></div><div class="hero-image">
+ <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-namdong-gu/">← 남동구 장례식장 비교로 돌아가기</a><time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time></div><div class="hero-image">
   <img src="/images/incheon-family-park.png" alt="인천 남동구 인천가족공원장례식장" onerror="this.style.display='none';">
  </div>
 
@@ -274,37 +290,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #f0ba47;outline-offset:3p
   <h2>인천가족공원장례식장 빈소별 사용료</h2>
   <p>제공된 요금표에는 <strong>귀빈실·동백실·목련실</strong> 총 3개 빈소의 시간당 요금과 1일 사용료가 기재되어 있습니다.</p>
 
-  <div class="room-grid">
-   <div class="room-card">
-    <span>80평형 · 약 264㎡</span>
-    <h3>귀빈실</h3>
-    <strong>792,000원</strong>
-    <small>1일 사용료 · 시간당 33,000원</small>
-   </div>
-   <div class="room-card">
-    <span>60평형 · 약 198㎡</span>
-    <h3>동백실</h3>
-    <strong>672,000원</strong>
-    <small>1일 사용료 · 시간당 28,000원</small>
-   </div>
-   <div class="room-card">
-    <span>50평형 · 약 165㎡</span>
-    <h3>목련실</h3>
-    <strong>480,000원</strong>
-    <small>1일 사용료 · 시간당 20,000원</small>
-   </div>
-  </div>
+  
 
-  <h3>인천가족공원장례식장 빈소 상세 요금표</h3>
+  
   <div class="table-wrap">
    <table>
     <thead>
-     <tr><th>빈소</th><th>평형</th><th>시간당</th><th>1일 사용료</th></tr>
+     <tr><th scope="col">빈소</th><th scope="col">평형</th><th scope="col" class="fee-head">시간당</th><th scope="col" class="fee-head">1일 사용료</th></tr>
     </thead>
     <tbody>
-     <tr><td>귀빈실</td><td>80평형 (264㎡)</td><td>33,000원</td><td class="price">792,000원</td></tr>
-     <tr><td>동백실</td><td>60평형 (198㎡)</td><td>28,000원</td><td class="price">672,000원</td></tr>
-     <tr><td>목련실</td><td>50평형 (165㎡)</td><td>20,000원</td><td class="price">480,000원</td></tr>
+     <tr><td>귀빈실</td><td>80평형 (264㎡)</td><td class="fee">33,000원</td><td class="price fee">792,000원</td></tr>
+     <tr><td>동백실</td><td>60평형 (198㎡)</td><td class="fee">28,000원</td><td class="price fee">672,000원</td></tr>
+     <tr><td>목련실</td><td>50평형 (165㎡)</td><td class="fee">20,000원</td><td class="price fee">480,000원</td></tr>
     </tbody>
    </table>
   </div>

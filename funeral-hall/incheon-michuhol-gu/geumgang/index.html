@@ -668,6 +668,22 @@ button:focus-visible{
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -747,7 +763,7 @@ button:focus-visible{
 
   <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-link" href="/funeral-hall/incheon-michuhol-gu/">
     ← 미추홀구 장례식장 비교로 돌아가기
-  </a><time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time></div><div class="hero-image">
+  </a><time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time></div><div class="hero-image">
     <img
       src="/images/geumgang.png"
       alt="인천 미추홀구 금강장례식장"
@@ -844,69 +860,18 @@ button:focus-visible{
       24시간 기준</strong>으로 정리했습니다.
     </p>
 
-    <div class="room-grid">
+    
 
-      <div class="room-card">
-        <span>45평형</span>
-        <h3>201호</h3>
-        <strong>600,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card">
-        <span>45평형</span>
-        <h3>202호</h3>
-        <strong>600,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card">
-        <span>55평형</span>
-        <h3>301호</h3>
-        <strong>840,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card">
-        <span>50평형</span>
-        <h3>302호</h3>
-        <strong>720,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card">
-        <span>60평형</span>
-        <h3>401호</h3>
-        <strong>900,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card">
-        <span>60평형</span>
-        <h3>402호</h3>
-        <strong>900,000원</strong>
-        <small>24시간 사용료</small>
-      </div>
-
-      <div class="room-card combined">
-        <span>120평형 · 통합 사용</span>
-        <h3>401호 + 402호</h3>
-        <strong>1,800,000원</strong>
-        <small>24시간 사용료 · 별도 빈소가 아닌 통합 이용</small>
-      </div>
-
-    </div>
-
-    <h3>금강장례식장 빈소 요금표</h3>
+    
 
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th>빈소</th>
-            <th>평형</th>
-            <th>사용 기준</th>
-            <th>빈소 사용료</th>
+            <th scope="col">빈소</th>
+            <th scope="col">평형</th>
+            <th scope="col">사용 기준</th>
+            <th scope="col" class="fee-head">빈소 사용료</th>
           </tr>
         </thead>
         <tbody>
@@ -914,43 +879,43 @@ button:focus-visible{
             <td>201호</td>
             <td>45평형</td>
             <td>24시간</td>
-            <td class="price">600,000원</td>
+            <td class="price fee">600,000원</td>
           </tr>
           <tr>
             <td>202호</td>
             <td>45평형</td>
             <td>24시간</td>
-            <td class="price">600,000원</td>
+            <td class="price fee">600,000원</td>
           </tr>
           <tr>
             <td>301호</td>
             <td>55평형</td>
             <td>24시간</td>
-            <td class="price">840,000원</td>
+            <td class="price fee">840,000원</td>
           </tr>
           <tr>
             <td>302호</td>
             <td>50평형</td>
             <td>24시간</td>
-            <td class="price">720,000원</td>
+            <td class="price fee">720,000원</td>
           </tr>
           <tr>
             <td>401호</td>
             <td>60평형</td>
             <td>24시간</td>
-            <td class="price">900,000원</td>
+            <td class="price fee">900,000원</td>
           </tr>
           <tr>
             <td>402호</td>
             <td>60평형</td>
             <td>24시간</td>
-            <td class="price">900,000원</td>
+            <td class="price fee">900,000원</td>
           </tr>
           <tr>
             <td><strong>401호+402호</strong></td>
             <td>120평형</td>
             <td>24시간 · 통합</td>
-            <td class="price">1,800,000원</td>
+            <td class="price fee">1,800,000원</td>
           </tr>
         </tbody>
       </table>

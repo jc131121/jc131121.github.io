@@ -295,6 +295,22 @@ footer a{color:#fff}
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -358,7 +374,7 @@ footer a{color:#fff}
 
 <main class="wrap main">
 
- <time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time><img class="photo"
+ <time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time><img class="photo"
       src="/images/incheon-medical-center.png"
       alt="인천광역시의료원 장례식장 외관"
       loading="lazy">
@@ -380,88 +396,40 @@ footer a{color:#fff}
 
  <section class="section" id="rooms">
   <h2>빈소별 평수와 1일 사용료</h2>
-  <p class="section-intro">
-   제공된 인천광역시의료원 시설 요금자료를 기준으로
-   정리했습니다. 방문자가 쉽게 비교할 수 있도록
-   평수를 먼저 표시했습니다.
-  </p>
-
-  <div class="price-grid">
-
-   <div class="price-card">
-    <span class="room">401호 · 403호</span>
-    <strong class="pyeong">50평형</strong>
-    <strong class="money">500,000원</strong>
-    <span class="unit">1일(24시간) / 165.2㎡</span>
-   </div>
-
-   <div class="price-card">
-    <span class="room">402호</span>
-    <strong class="pyeong">60평형</strong>
-    <strong class="money">600,000원</strong>
-    <span class="unit">1일(24시간) / 198.3㎡</span>
-   </div>
-
-   <div class="price-card">
-    <span class="room">101호 · 102호</span>
-    <strong class="pyeong">80평형</strong>
-    <strong class="money">800,000원</strong>
-    <span class="unit">1일(24시간) / 268.7㎡</span>
-   </div>
-
-   <div class="price-card">
-    <span class="room">301호 · 302호</span>
-    <strong class="pyeong">85평형</strong>
-    <strong class="money">850,000원</strong>
-    <span class="unit">1일(24시간) / 277.6㎡</span>
-   </div>
-
-   <div class="price-card">
-    <span class="room">201호</span>
-    <strong class="pyeong">160평형</strong>
-    <strong class="money">1,600,000원</strong>
-    <span class="unit">1일(24시간) / 538.8㎡</span>
-   </div>
-
-  </div>
-
-  <h3>빈소별 시간당 사용료</h3>
-
-  <div class="table-scroll">
+  <p>시간당 요금과 1일 요금은 의료원 자료에 각각 표시된 금액입니다.</p><div class="table-scroll">
    <table>
     <thead>
      <tr>
-      <th>빈소</th>
-      <th>평수</th>
-      <th>시간당 요금</th>
-     </tr>
+      <th scope="col">빈소</th>
+      <th scope="col">평수</th>
+      <th scope="col" class="fee-head">시간당</th><th scope="col" class="fee-head">1일(24시간)</th></tr>
     </thead>
     <tbody>
      <tr>
       <td>401호·403호</td>
-      <td>50평형</td>
-      <td class="price">20,900원</td>
-     </tr>
+      <td>50평형<small>165.2㎡</small></td>
+      <td class="price fee">20,900원</td>
+     <td class="fee">500,000원</td></tr>
      <tr>
       <td>402호</td>
-      <td>60평형</td>
-      <td class="price">25,000원</td>
-     </tr>
+      <td>60평형<small>198.3㎡</small></td>
+      <td class="price fee">25,000원</td>
+     <td class="fee">600,000원</td></tr>
      <tr>
       <td>101호·102호</td>
-      <td>80평형</td>
-      <td class="price">33,400원</td>
-     </tr>
+      <td>80평형<small>268.7㎡</small></td>
+      <td class="price fee">33,400원</td>
+     <td class="fee">800,000원</td></tr>
      <tr>
       <td>301호·302호</td>
-      <td>85평형</td>
-      <td class="price">35,500원</td>
-     </tr>
+      <td>85평형<small>277.6㎡</small></td>
+      <td class="price fee">35,500원</td>
+     <td class="fee">850,000원</td></tr>
      <tr>
       <td>201호</td>
-      <td>160평형</td>
-      <td class="price">66,700원</td>
-     </tr>
+      <td>160평형<small>538.8㎡</small></td>
+      <td class="price fee">66,700원</td>
+     <td class="fee">1,600,000원</td></tr>
     </tbody>
    </table>
   </div>

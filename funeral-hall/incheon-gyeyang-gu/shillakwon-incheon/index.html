@@ -848,6 +848,22 @@ button:focus-visible {
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 31개 장례식장 비용 계산하기 →</a></div>
@@ -952,7 +968,7 @@ button:focus-visible {
   </a>
 
   <!-- 장례식장 사진: 기존 이미지 경로 유지 -->
-  <time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time><img
+  <time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time><img
     class="hero-image"
     src="/images/shillakwon-incheon.png"
     alt="인천 계양구 쉴낙원 인천장례식장 외관"
@@ -1065,107 +1081,11 @@ button:focus-visible {
       <strong>1일 사용료를 24시간 기준으로 정리한 금액</strong>입니다.
     </p>
 
-    <div class="summary-grid">
+    
 
-      <div class="summary-card">
-        <span>빈소 수</span>
-        <strong>11실</strong>
-      </div>
+    
 
-      <div class="summary-card">
-        <span>최저 빈소료 / 24시간</span>
-        <strong>590,000원</strong>
-      </div>
-
-      <div class="summary-card">
-        <span>최고 빈소료 / 24시간</span>
-        <strong>1,850,000원</strong>
-      </div>
-
-    </div>
-
-    <div class="room-grid">
-
-      <div class="room-card">
-        <span class="name">VIP 1호실</span>
-        <span class="size">495㎡ / 150평형</span>
-        <strong class="amount">1,850,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">VIP 2호실</span>
-        <span class="size">495㎡ / 150평형</span>
-        <strong class="amount">1,850,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">특 3호실</span>
-        <span class="size">429㎡ / 130평형</span>
-        <strong class="amount">1,590,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">특 5호실</span>
-        <span class="size">330㎡ / 100평형</span>
-        <strong class="amount">1,320,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">특 6호실</span>
-        <span class="size">330㎡ / 100평형</span>
-        <strong class="amount">1,320,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">특 7호실</span>
-        <span class="size">330㎡ / 100평형</span>
-        <strong class="amount">1,320,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">8호실</span>
-        <span class="size">247㎡ / 75평형</span>
-        <strong class="amount">880,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">9호실</span>
-        <span class="size">204㎡ / 62평형</span>
-        <strong class="amount">900,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">10호실</span>
-        <span class="size">247㎡ / 75평형</span>
-        <strong class="amount">950,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">11호실</span>
-        <span class="size">148㎡ / 45평형</span>
-        <strong class="amount">590,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">12호실</span>
-        <span class="size">181㎡ / 55평형</span>
-        <strong class="amount">680,000원</strong>
-        <span class="period">24시간 기준</span>
-      </div>
-
-    </div>
-
-    <h3>빈소 11개 호실 요금 비교표</h3>
+    
 
     <div class="table-wrap">
       <table>
@@ -1173,64 +1093,64 @@ button:focus-visible {
           <tr>
             <th scope="col">빈소</th>
             <th scope="col">평형</th>
-            <th scope="col">24시간 사용료</th>
+            <th scope="col" class="fee-head">24시간 사용료</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>VIP 1호실</td>
             <td>495㎡ / 150평형</td>
-            <td class="price">1,850,000원</td>
+            <td class="price fee">1,850,000원</td>
           </tr>
           <tr>
             <td>VIP 2호실</td>
             <td>495㎡ / 150평형</td>
-            <td class="price">1,850,000원</td>
+            <td class="price fee">1,850,000원</td>
           </tr>
           <tr>
             <td>특 3호실</td>
             <td>429㎡ / 130평형</td>
-            <td class="price">1,590,000원</td>
+            <td class="price fee">1,590,000원</td>
           </tr>
           <tr>
             <td>특 5호실</td>
             <td>330㎡ / 100평형</td>
-            <td class="price">1,320,000원</td>
+            <td class="price fee">1,320,000원</td>
           </tr>
           <tr>
             <td>특 6호실</td>
             <td>330㎡ / 100평형</td>
-            <td class="price">1,320,000원</td>
+            <td class="price fee">1,320,000원</td>
           </tr>
           <tr>
             <td>특 7호실</td>
             <td>330㎡ / 100평형</td>
-            <td class="price">1,320,000원</td>
+            <td class="price fee">1,320,000원</td>
           </tr>
           <tr>
             <td>8호실</td>
             <td>247㎡ / 75평형</td>
-            <td class="price">880,000원</td>
+            <td class="price fee">880,000원</td>
           </tr>
           <tr>
             <td>9호실</td>
             <td>204㎡ / 62평형</td>
-            <td class="price">900,000원</td>
+            <td class="price fee">900,000원</td>
           </tr>
           <tr>
             <td>10호실</td>
             <td>247㎡ / 75평형</td>
-            <td class="price">950,000원</td>
+            <td class="price fee">950,000원</td>
           </tr>
           <tr>
             <td>11호실</td>
             <td>148㎡ / 45평형</td>
-            <td class="price">590,000원</td>
+            <td class="price fee">590,000원</td>
           </tr>
           <tr>
             <td>12호실</td>
             <td>181㎡ / 55평형</td>
-            <td class="price">680,000원</td>
+            <td class="price fee">680,000원</td>
           </tr>
         </tbody>
       </table>

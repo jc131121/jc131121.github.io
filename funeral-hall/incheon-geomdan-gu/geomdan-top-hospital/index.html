@@ -899,6 +899,22 @@
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 장례비용 계산기 →</a></div>
@@ -983,7 +999,7 @@
 </section>
 
 <div class="wrap hero-image">
-  <time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time><img
+  <time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 8px auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time><img
     src="/images/geomdan-top-hospital.png"
     alt="검단탑병원장례식장 시설 사진"
     width="1160"
@@ -1097,43 +1113,9 @@
       24시간 기준 사용료입니다.
     </p>
 
-    <div class="room-list">
+    
 
-      <div class="room-item">
-        <span class="room-name">특1호실</span>
-        <strong class="room-size">80평형</strong>
-        <strong class="room-price">960,000원</strong>
-        <span class="room-unit">24시간 기준</span>
-        <span class="room-hourly">시간당 40,000원</span>
-      </div>
-
-      <div class="room-item">
-        <span class="room-name">특2호실</span>
-        <strong class="room-size">80평형</strong>
-        <strong class="room-price">960,000원</strong>
-        <span class="room-unit">24시간 기준</span>
-        <span class="room-hourly">시간당 40,000원</span>
-      </div>
-
-      <div class="room-item">
-        <span class="room-name">3호실</span>
-        <strong class="room-size">35평형</strong>
-        <strong class="room-price">576,000원</strong>
-        <span class="room-unit">24시간 기준</span>
-        <span class="room-hourly">시간당 24,000원</span>
-      </div>
-
-      <div class="room-item">
-        <span class="room-name">5호실</span>
-        <strong class="room-size">50평형</strong>
-        <strong class="room-price">768,000원</strong>
-        <span class="room-unit">24시간 기준</span>
-        <span class="room-hourly">시간당 32,000원</span>
-      </div>
-
-    </div>
-
-    <h3>빈소별 사용료 비교표</h3>
+    
 
     <div class="table-wrap">
       <table>
@@ -1141,34 +1123,34 @@
           <tr>
             <th scope="col">호실</th>
             <th scope="col">평형</th>
-            <th scope="col">시간당</th>
-            <th scope="col">24시간 기준</th>
+            <th scope="col" class="fee-head">시간당</th>
+            <th scope="col" class="fee-head">24시간 기준</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>특1호실</td>
             <td>80평형</td>
-            <td>40,000원</td>
-            <td class="price">960,000원</td>
+            <td class="fee">40,000원</td>
+            <td class="price fee">960,000원</td>
           </tr>
           <tr>
             <td>특2호실</td>
             <td>80평형</td>
-            <td>40,000원</td>
-            <td class="price">960,000원</td>
+            <td class="fee">40,000원</td>
+            <td class="price fee">960,000원</td>
           </tr>
           <tr>
             <td>3호실</td>
             <td>35평형</td>
-            <td>24,000원</td>
-            <td class="price">576,000원</td>
+            <td class="fee">24,000원</td>
+            <td class="price fee">576,000원</td>
           </tr>
           <tr>
             <td>5호실</td>
             <td>50평형</td>
-            <td>32,000원</td>
-            <td class="price">768,000원</td>
+            <td class="fee">32,000원</td>
+            <td class="price fee">768,000원</td>
           </tr>
         </tbody>
       </table>

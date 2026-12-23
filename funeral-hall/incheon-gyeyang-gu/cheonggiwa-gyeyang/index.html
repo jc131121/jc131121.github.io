@@ -600,6 +600,22 @@ a:focus-visible,button:focus-visible{
 <link rel="stylesheet" href="/assets/funeral-hall-warm-2026.css?v=1">
 <link rel="stylesheet" href="/assets/se-sticky-cta.css?v=6">
 <link rel="stylesheet" href="/assets/seoro/shared-compact-v24.css">
+<style id="hall-room-table">
+#rooms .table-wrap,#rooms .table-scroll{width:100%;max-width:100%;overflow-x:auto;border-radius:12px;margin:16px 0}
+#rooms table{display:table!important;min-width:0!important;width:100%!important;table-layout:auto!important;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#rooms table th,#rooms table td{padding:13px 12px;line-height:1.45;text-align:left;vertical-align:middle;white-space:normal!important;word-break:keep-all;overflow-wrap:anywhere;min-width:0!important;width:auto!important}
+#rooms table th{background:#eef5f4;color:#25443f;font-weight:700}
+#rooms table td{color:#293f3d}
+#rooms table tbody tr:nth-child(even) td{background:#f7f9f9}
+#rooms table .fee{white-space:nowrap!important;font-weight:700;color:#155649;text-align:right}
+#rooms table th.fee-head{text-align:right}
+#rooms table small{display:block;font-size:.92em;color:#536866}
+@media(max-width:640px){
+#rooms table th,#rooms table td,#rooms table td strong{font-size:14px!important;line-height:1.45}
+#rooms table th,#rooms table td{padding:10px 5px!important;letter-spacing:-.03em}
+#rooms table td:first-child{font-weight:600}
+}
+</style>
 </head>
 
 <body><div style="background:#e3eedc;text-align:center;padding:9px;font:700 14px sans-serif"><a href="/funeral-calculator/" style="color:#35594e">🌿 인천 31개 장례식장 비용 계산하기 →</a></div>
@@ -679,7 +695,7 @@ a:focus-visible,button:focus-visible{
 
   <div class="se-photo-top" style="display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px"><a style="margin:0" class="back-btn" href="/funeral-hall/incheon-gyeyang-gu/">
     ← 계양구 장례식장 비교로 돌아가기
-  </a><time class="se-last-update" datetime="2026-12-23T14:57+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 14:57</time></div><img
+  </a><time class="se-last-update" datetime="2026-12-23T15:13+09:00" title="페이지를 수정한 한국 시각입니다. 요금 시행일은 별도로 확인해 주세요." style="display:block;box-sizing:border-box;text-align:right;background:none;border:0;box-shadow:none;padding:0;margin:0 0 0 auto;color:#52616d;font-family:inherit;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:0;white-space:nowrap">최근업데이트 2026.12.23 15:13</time></div><img
     class="hero-image"
     src="/images/cheonggiwa-gyeyang.png"
     alt="인천 계양구 청기와장례식장 계양점 외관"
@@ -758,173 +774,70 @@ a:focus-visible,button:focus-visible{
   <section class="section" id="rooms">
     <h2>청기와장례식장 계양점 빈소별 24시간 사용료</h2>
 
-    <p>
-      제공자료 기준 총 <strong>11개 빈소</strong>가 있으며
-      <strong>45평형부터 98평형</strong>까지 구성되어 있습니다.
-      아래 요금은 제공된 <strong>1일 사용료</strong>를
-      24시간 기준으로 정리한 금액입니다.
-    </p>
-
-    <div class="summary-grid">
-      <div class="summary-card">
-        <span>빈소 수</span>
-        <strong>11실</strong>
-      </div>
-      <div class="summary-card">
-        <span>가장 낮은 1일 빈소료</span>
-        <strong>650,000원</strong>
-      </div>
-      <div class="summary-card">
-        <span>가장 높은 1일 빈소료</span>
-        <strong>1,280,000원</strong>
-      </div>
-    </div>
-
-    <div class="room-grid">
-      <div class="room-card">
-        <span class="name">특실 101호</span>
-        <span class="size">98평형</span>
-        <strong class="amount">1,280,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">102호</span>
-        <span class="size">48평형</span>
-        <strong class="amount">650,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">201호</span>
-        <span class="size">88평형</span>
-        <strong class="amount">1,180,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">202호</span>
-        <span class="size">68평형</span>
-        <strong class="amount">980,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">203호</span>
-        <span class="size">88평형</span>
-        <strong class="amount">1,180,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">204호</span>
-        <span class="size">68평형</span>
-        <strong class="amount">980,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">205호</span>
-        <span class="size">50평형</span>
-        <strong class="amount">700,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">301호</span>
-        <span class="size">78평형</span>
-        <strong class="amount">1,080,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">302호</span>
-        <span class="size">60평형</span>
-        <strong class="amount">900,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">303호</span>
-        <span class="size">68평형</span>
-        <strong class="amount">980,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-
-      <div class="room-card">
-        <span class="name">304호</span>
-        <span class="size">45평형</span>
-        <strong class="amount">650,000원</strong>
-        <span class="period">1일 · 24시간 기준</span>
-      </div>
-    </div>
-
-    <h3>빈소 11개 호실 요금 비교표</h3>
-
-    <div class="table-wrap">
+    <p>빈소는 45~98평형으로 총 11실입니다. 요금은 1일(24시간) 기준입니다.</p><div class="table-wrap">
       <table>
         <thead>
           <tr>
             <th scope="col">빈소</th>
             <th scope="col">평형</th>
-            <th scope="col">24시간 사용료</th>
+            <th scope="col" class="fee-head">24시간 사용료</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>특실 101호</td>
             <td>98평형</td>
-            <td class="price">1,280,000원</td>
+            <td class="price fee">1,280,000원</td>
           </tr>
           <tr>
             <td>102호</td>
             <td>48평형</td>
-            <td class="price">650,000원</td>
+            <td class="price fee">650,000원</td>
           </tr>
           <tr>
             <td>201호</td>
             <td>88평형</td>
-            <td class="price">1,180,000원</td>
+            <td class="price fee">1,180,000원</td>
           </tr>
           <tr>
             <td>202호</td>
             <td>68평형</td>
-            <td class="price">980,000원</td>
+            <td class="price fee">980,000원</td>
           </tr>
           <tr>
             <td>203호</td>
             <td>88평형</td>
-            <td class="price">1,180,000원</td>
+            <td class="price fee">1,180,000원</td>
           </tr>
           <tr>
             <td>204호</td>
             <td>68평형</td>
-            <td class="price">980,000원</td>
+            <td class="price fee">980,000원</td>
           </tr>
           <tr>
             <td>205호</td>
             <td>50평형</td>
-            <td class="price">700,000원</td>
+            <td class="price fee">700,000원</td>
           </tr>
           <tr>
             <td>301호</td>
             <td>78평형</td>
-            <td class="price">1,080,000원</td>
+            <td class="price fee">1,080,000원</td>
           </tr>
           <tr>
             <td>302호</td>
             <td>60평형</td>
-            <td class="price">900,000원</td>
+            <td class="price fee">900,000원</td>
           </tr>
           <tr>
             <td>303호</td>
             <td>68평형</td>
-            <td class="price">980,000원</td>
+            <td class="price fee">980,000원</td>
           </tr>
           <tr>
             <td>304호</td>
             <td>45평형</td>
-            <td class="price">650,000원</td>
+            <td class="price fee">650,000원</td>
           </tr>
         </tbody>
       </table>
