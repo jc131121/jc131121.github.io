@@ -16,26 +16,41 @@ if (parts.scheme != 'https' or not parts.hostname or parts.path not in ('','/')
 origin = 'https://' + parts.hostname.encode('idna').decode() + '/'
 root = Path(__file__).resolve().parent
 sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+
+# A page may have no JSON-LD, or several records (e.g. WebPage and Article).
+ld = re.compile(r"""(<script\b[^>]*?\sTYPE\s*=\s*["']application/ld\+json["'][^>]*>)(.*?)(</script\s*>)""", re.I | re.S)
+canonical = re.compile(r"""(<link\s+rel=["']canonical["']\s+href=["'])[^"']*(["']\s*/?>)""", re.I)
+robots = re.compile(r"""<meta\b(?=[^>]*\sname=["']robots["'])(?=[^>]*\scontent=["'][^"']*\bnoindex\b)[^>]*>""", re.I)
+
+def update_record(match, url, path):
+    try:
+        schema = json.loads(match[2])
+    except json.JSONDecodeError as exc:
+        raise ValueError(f'{path}: invalid JSON-LD: {exc}') from exc
+    if not isinstance(schema, dict) or schema.get('@type') not in ('WebPage', 'CollectionPage', 'Article'):
+        return match[0]
+    schema['url'] = url
+    crumbs = schema.get('breadcrumb')
+    if isinstance(crumbs, dict):
+        for item in crumbs.get('itemListElement', []):
+            if isinstance(item, dict) and isinstance(item.get('item'), str):
+                target = urlsplit(urljoin(url, item['item'])).path
+                if target.endswith('/index.html'):
+                    target = target.removesuffix('index.html')
+                item['item'] = origin + target.lstrip('/')
+    body = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
+    return match[1] + body + match[3]
+
 for page in sorted(root.rglob('index.html')):
     path = page.relative_to(root).as_posix()
-    # Cloudflare Pages redirects index.html to the containing directory.
     url = origin + path.removesuffix('index.html')
     source = page.read_text(encoding='utf-8')
-    source = re.sub(r'<link rel="canonical" href="[^"]*"/>', f'<link rel="canonical" href="{url}"/>', source)
-    pattern = r'<script type="application/ld\+json">(.*?)</script>'
-    match = re.search(pattern, source)
-    schema = json.loads(match[1])
-    schema['url'] = url
-    for item in schema.get('breadcrumb', {}).get('itemListElement', []):
-        if 'item' in item:
-            # Root-relative identity is preserved even when rebinding a previous domain.
-            target = urlsplit(urljoin(url, item['item'])).path
-            if target.endswith('/index.html'):
-                target = target.removesuffix('index.html')
-            item['item'] = origin + target.lstrip('/')
-    source = source[:match.start(1)] + json.dumps(schema,ensure_ascii=False) + source[match.end(1):]
+    source, count = canonical.subn(lambda m: m[1]+url+m[2], source)
+    if count != 1:
+        raise ValueError(f'{path}: expected one canonical link, found {count}')
+    source = ld.sub(lambda m: update_record(m, url, path), source)
     page.write_text(source,encoding='utf-8')
-    if 'content="noindex,follow"' not in source:
+    if not robots.search(source):
         ET.SubElement(ET.SubElement(sitemap,'url'),'loc').text = url
 ET.indent(sitemap)
 ET.ElementTree(sitemap).write(root/'sitemap.xml', encoding='utf-8', xml_declaration=True)
