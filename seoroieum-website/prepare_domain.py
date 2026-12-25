@@ -15,6 +15,15 @@ if (parts.scheme != 'https' or not parts.hostname or parts.path not in ('','/')
     parser.error('경로 없는 공식 HTTPS 도메인을 입력하세요.')
 origin = 'https://' + parts.hostname.encode('idna').decode() + '/'
 root = Path(__file__).resolve().parent
+# Preserve editorial dates only for exact URLs still eligible for indexing.
+source_map = root / 'sitemap.xml'
+lastmods = {}
+if source_map.is_file():
+    for entry in ET.parse(source_map).findall('{*}url'):
+        modified = entry.findtext('{*}lastmod')
+        if modified:
+            lastmods[entry.findtext('{*}loc')] = modified
+
 sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 
 # A page may have no JSON-LD, or several records (e.g. WebPage and Article).
@@ -51,7 +60,10 @@ for page in sorted(root.rglob('index.html')):
     source = ld.sub(lambda m: update_record(m, url, path), source)
     page.write_text(source,encoding='utf-8')
     if not robots.search(source):
-        ET.SubElement(ET.SubElement(sitemap,'url'),'loc').text = url
+        entry = ET.SubElement(sitemap, 'url')
+        ET.SubElement(entry, 'loc').text = url
+        if url in lastmods:
+            ET.SubElement(entry, 'lastmod').text = lastmods[url]
 ET.indent(sitemap)
 ET.ElementTree(sitemap).write(root/'sitemap.xml', encoding='utf-8', xml_declaration=True)
 (root/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'sitemap.xml\n',encoding='utf-8')
