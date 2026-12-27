@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://seroeumfuneral.co.kr/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/about/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc></url>
@@ -351,7 +351,7 @@
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yeongdeungpo-gu/hall-025/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yongsan-gu/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yongsan-gu/hall-029/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/guide/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/guide/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/burial/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/cremation/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/documents/</loc></url>
@@ -407,4 +407,7 @@
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/transfer-boundary/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/urn-lid-size/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/quiet-farewell/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/director-burial-escort/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261227-escort.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/seoul-crematorium-waiting/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261227-wait.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/death-registration-desk/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261227-report.webp</image:loc></image:image></url>
 </urlset>
