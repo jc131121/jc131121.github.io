@@ -18,11 +18,19 @@ root = Path(__file__).resolve().parent
 # Preserve editorial dates only for exact URLs still eligible for indexing.
 source_map = root / 'sitemap.xml'
 lastmods = {}
+image_urls = {}
+image_namespace = 'http://www.google.com/schemas/sitemap-image/1.1'
+ET.register_namespace('image', image_namespace)
 if source_map.is_file():
     for entry in ET.parse(source_map).findall('{*}url'):
         modified = entry.findtext('{*}lastmod')
+        page_url = entry.findtext('{*}loc')
         if modified:
-            lastmods[entry.findtext('{*}loc')] = modified
+            lastmods[page_url] = modified
+        urls = [item.findtext(f'{{{image_namespace}}}loc')
+                for item in entry.findall(f'{{{image_namespace}}}image')]
+        if urls:
+            image_urls[page_url] = [url for url in urls if url and url.startswith(origin)]
 
 sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 
@@ -64,6 +72,9 @@ for page in sorted(root.rglob('index.html')):
         ET.SubElement(entry, 'loc').text = url
         if url in lastmods:
             ET.SubElement(entry, 'lastmod').text = lastmods[url]
+        for image_url in image_urls.get(url, []):
+            image = ET.SubElement(entry, f'{{{image_namespace}}}image')
+            ET.SubElement(image, f'{{{image_namespace}}}loc').text = image_url
 ET.indent(sitemap)
 ET.ElementTree(sitemap).write(root/'sitemap.xml', encoding='utf-8', xml_declaration=True)
 (root/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'sitemap.xml\n',encoding='utf-8')
