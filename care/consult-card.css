@@ -1,0 +1,17 @@
+/* CARE-001: approved four-action consultation card; scoped to care pages only. */
+.se-care-credit{border-top:1px solid #cfdae1;margin:20px 0 0;padding:16px 0;color:#405567;font-size:14px;line-height:1.65}
+.se-care-credit p{margin:0 0 4px}
+.se-care-menu,.se-care-menu *,.se-care-reopen{box-sizing:border-box}
+.se-care-menu{position:fixed;z-index:90;right:18px;top:50%;transform:translateY(-50%);width:235px;padding:17px 14px;border-radius:20px;background:#f8faf5;color:#294b40;border:1px solid #d0dfcf;box-shadow:0 12px 38px rgba(41,75,64,.22);line-height:1.35;text-align:center;font-family:inherit}
+.se-care-menu[hidden],.se-care-reopen[hidden],.se-care-close[hidden]{display:none!important}
+.se-care-title{display:block;padding-right:13px;margin:0 0 12px;font-size:15px;line-height:1.45;font-weight:850;letter-spacing:-.025em}
+.se-care-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.se-care-actions a{display:flex;align-items:center;justify-content:center;gap:3px;min-height:50px;padding:8px 5px;border-radius:12px;text-align:center;font-size:12px;font-weight:800;text-decoration:none;line-height:1.35;word-break:keep-all;white-space:normal;border:1px solid #cbdcca}
+.se-care-actions .se-care-call{background:#326b55;color:#fff;border-color:#326b55}
+.se-care-actions .se-care-product{background:#e4efe1;color:#294b40}
+.se-care-actions .se-care-cost{background:#f7e9d0;color:#294b40;border-color:#e1d1b3}
+.se-care-close{position:absolute;right:5px;top:4px;width:30px;height:30px;border:0;background:transparent;color:#294b40;font-size:20px;line-height:1;border-radius:50%;cursor:pointer}
+.se-care-reopen{position:fixed;z-index:90;right:18px;top:50%;transform:translateY(-50%);border:0;border-radius:999px;background:#326b55;color:#fff;box-shadow:0 6px 20px rgba(41,75,64,.24);padding:12px 16px;font-family:inherit;font-size:13px;font-weight:700;line-height:1.4;min-height:44px;cursor:pointer}
+.se-care-actions a:focus-visible,.se-care-close:focus-visible,.se-care-reopen:focus-visible{outline:3px solid #b88955;outline-offset:3px}
+@media(max-width:1279px){.se-care-menu{right:12px;top:auto;bottom:max(12px,env(safe-area-inset-bottom));transform:none;width:min(300px,calc(100vw - 24px));padding:15px 13px 13px}.se-care-title{text-align:left;padding-right:27px;margin-bottom:10px}.se-care-actions a{min-height:48px;font-size:13px}.se-care-reopen{top:auto;bottom:max(12px,env(safe-area-inset-bottom));right:12px;transform:none}body:has(.se-care-menu:not([hidden])){padding-bottom:210px}body:has(.se-care-reopen:not([hidden])){padding-bottom:70px}}
+@media(max-height:480px){.se-care-menu{position:relative;top:auto;right:auto;bottom:auto;transform:none;margin:16px auto;width:min(300px,calc(100% - 24px))}.se-care-reopen{position:relative;top:auto;right:auto;bottom:auto;transform:none;display:block;margin:16px auto}body:has(.se-care-menu:not([hidden])),body:has(.se-care-reopen:not([hidden])){padding-bottom:0}}
