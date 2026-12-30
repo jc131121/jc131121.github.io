@@ -2,10 +2,10 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://seroeumfuneral.co.kr/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/about/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/options/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/seats/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/compare/</loc><lastmod>2026-12-25</lastmod></url>
@@ -351,7 +351,7 @@
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yeongdeungpo-gu/hall-025/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yongsan-gu/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/funeral-halls/seoul/yongsan-gu/hall-029/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/guide/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/guide/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/burial/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/cremation/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/guide/documents/</loc></url>
@@ -425,4 +425,7 @@
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/jungnang-application/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/jungnang-application/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/gangnam-reservation/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/gangnam-reservation/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/dongdaemun-documents/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/dongdaemun-documents/steps.svg</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/samsung-65-floor/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-samsung-65-floor-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-samsung-65-floor-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-samsung-65-floor-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/ilsan-hospital-12-hours/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-ilsan-hospital-12-hours-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-ilsan-hospital-12-hours-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-ilsan-hospital-12-hours-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/notice-family-roles/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-notice-family-roles-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-notice-family-roles-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261230-notice-family-roles-3.webp</image:loc></image:image></url>
 </urlset>
