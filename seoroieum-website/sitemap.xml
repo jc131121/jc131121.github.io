@@ -2,10 +2,10 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://seroeumfuneral.co.kr/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/about/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-choice.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-staff.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/options/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/seats/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/compare/</loc><lastmod>2026-12-25</lastmod></url>
@@ -431,4 +431,7 @@
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/seobu-exit/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/seobu-exit/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/nature-checkin/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/nature-checkin/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/gyeonggi/bundangsu-reports/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/gyeonggi/bundangsu-reports/steps.svg</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/incheon-st-marys-vip-11-12/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-incheon-st-marys-vip-11-12-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-incheon-st-marys-vip-11-12-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-incheon-st-marys-vip-11-12-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/kuh-48-seats/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-kuh-48-seats-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-kuh-48-seats-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-kuh-48-seats-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/ilsan-bill-before-departure/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-ilsan-bill-before-departure-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-ilsan-bill-before-departure-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261231-ilsan-bill-before-departure-3.webp</image:loc></image:image></url>
 </urlset>
