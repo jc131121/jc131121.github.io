@@ -2,10 +2,10 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://seroeumfuneral.co.kr/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/about/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-choice.webp</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-staff.webp</image:loc></image:image></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/options/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/seats/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/compare/</loc><lastmod>2026-12-25</lastmod></url>
@@ -437,4 +437,7 @@
 <url><loc>https://seroeumfuneral.co.kr/care/gyeonggi/gunpo-nambu-delay/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/gyeonggi/gunpo-nambu-delay/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/central-dates/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/central-dates/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/gyeonggi/bundang-central-packing/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/gyeonggi/bundang-central-packing/steps.svg</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/suwon-yeonhwa-202-101/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-suwon-yeonhwa-202-101-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-suwon-yeonhwa-202-101-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-suwon-yeonhwa-202-101-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/inha-rooms-5-6-7-8/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-inha-rooms-5-6-7-8-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-inha-rooms-5-6-7-8-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-inha-rooms-5-6-7-8-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/incense-or-flower/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-incense-or-flower-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-incense-or-flower-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270101-incense-or-flower-3.webp</image:loc></image:image></url>
 </urlset>
