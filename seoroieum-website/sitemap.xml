@@ -2,10 +2,10 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://seroeumfuneral.co.kr/</loc></url>
 <url><loc>https://seroeumfuneral.co.kr/about/</loc></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/choice/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-choice.webp</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/guide/staff/</loc><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20261221-staff.webp</image:loc></image:image></url>
-<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/options/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/articles/hall/seats/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://seroeumfuneral.co.kr/compare/</loc><lastmod>2026-12-25</lastmod></url>
@@ -443,4 +443,7 @@
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/seocho-outpatient/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/seocho-outpatient/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/smart-review/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/smart-review/steps.svg</image:loc></image:image></url>
 <url><loc>https://seroeumfuneral.co.kr/care/seoul/songpa-table/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/care/seoul/songpa-table/steps.svg</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/asan-reception-21/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-asan-reception-21-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-asan-reception-21-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-asan-reception-21-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/hall/paju-special-rooms/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-paju-special-rooms-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-paju-special-rooms-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-paju-special-rooms-3.webp</image:loc></image:image></url>
+<url><loc>https://seroeumfuneral.co.kr/articles/guide/drink-returns/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-drink-returns-1.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-drink-returns-2.webp</image:loc></image:image><image:image><image:loc>https://seroeumfuneral.co.kr/articles/images/20270102-drink-returns-3.webp</image:loc></image:image></url>
 </urlset>
