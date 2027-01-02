@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/</loc></url>
-<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/guide/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/guide/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/guide/budget/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20261221-budget.webp</image:loc></image:image></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/guide/estimate/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20261221-estimate.webp</image:loc></image:image></url>
-<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/clock/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20261221-clock.webp</image:loc></image:image></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/room/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/funeral-calculator/</loc><lastmod>2026-12-25</lastmod></url>
@@ -111,4 +111,7 @@
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/ganghwa/ganghwa-contract/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/ganghwa/ganghwa-contract/steps.svg</image:loc></image:image></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/michuhol/jeil-visit/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/michuhol/jeil-visit/steps.svg</image:loc></image:image></url>
 <url><loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/michuhol/songdo-hana-return/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/care/incheon/michuhol/songdo-hana-return/steps.svg</image:loc></image:image></url>
+<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/himchan-table-103-105/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-himchan-table-103-105-1.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-himchan-table-103-105-2.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-himchan-table-103-105-3.webp</image:loc></image:image></url>
+<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/hall/hallym-ninety/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-hallym-ninety-1.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-hallym-ninety-2.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-hallym-ninety-3.webp</image:loc></image:image></url>
+<url><loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/guide/condolence-envelope/</loc><lastmod>2027-01-02</lastmod><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-condolence-envelope-1.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-condolence-envelope-2.webp</image:loc></image:image><image:image><image:loc>https://xn--9n2b23ih4huxapgj6y.kr/articles/images/20270102-condolence-envelope-3.webp</image:loc></image:image></url>
 </urlset>
